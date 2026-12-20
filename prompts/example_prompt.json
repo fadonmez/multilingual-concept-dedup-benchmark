@@ -1,0 +1,39 @@
+{
+  "question": "Do conceptA and conceptB teach the exact same language-learning rule or word sense and belong in a single progress-tracking entry?",
+  "criteria": {
+    "true": "Both descriptions refer to the same underlying grammatical pattern, usage rule, or specific word sense, differing only in phrasing, level of detail, or the example sentence context.",
+    "false": "The descriptions target different rules, different word senses, different grammatical roles, or distinct errors—even if they share surface words, a topic, or the same edited sentence."
+  },
+  "state": {
+    "task": "Evaluate whether two language-learning concept entries should be merged into one shared learning objective across multilingual pairs.",
+    "principles": [
+      "Judge equivalence by the specific teaching point described in each entry, not by surface word overlap alone.",
+      "If two entries quote the same corrected sentence but explain different changes inside it, treat them as distinct.",
+      "If a pair includes a correction on only one side, verify that both descriptions still specify the exact same rule before merging.",
+      "Separate distinct senses of polysemous words and near-synonyms with different usage constraints or registers.",
+      "Merge clear paraphrases when they describe the same grammatical or lexical distinction in different wording."
+    ],
+    "examples": [
+      {
+        "expected": true,
+        "conceptA": {
+          "semanticDescription": "Use the preposition 'on' before specific days of the week."
+        },
+        "conceptB": {
+          "semanticDescription": "Choose 'on' when naming a particular day such as Monday or Friday."
+        },
+        "note": "Both describe the exact same temporal preposition rule using different phrasing."
+      },
+      {
+        "expected": false,
+        "conceptA": {
+          "semanticDescription": "Select the past participle after 'have' when forming the present perfect."
+        },
+        "conceptB": {
+          "semanticDescription": "Use a plural verb when two subjects are joined by 'and'."
+        },
+        "note": "Even if both appear in the same edited paragraph, they teach unrelated grammatical rules."
+      }
+    ]
+  }
+}

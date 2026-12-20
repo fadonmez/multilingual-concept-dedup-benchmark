@@ -4,6 +4,8 @@ import csv
 import hashlib
 import json
 import math
+import random
+import statistics
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -13,8 +15,11 @@ EMBEDDING_GATE = 0.68
 DECISION_CUTOFF = 0.90
 EMBEDDING_GRID = (0.50, 0.55, 0.60, 0.65, 0.68, 0.70, 0.75, 0.80)
 DECISION_GRID = (0.70, 0.75, 0.80, 0.85, 0.90, 0.95)
+DECISION_TUNED_THRESHOLDS = (0.80, 0.70)
 VECTOR_SWEEP = (*EMBEDDING_GRID, 0.85, 0.90)
 EDGE_SWEEP = (0.90, 0.85, 0.80)
+CV_FOLDS = 5
+CV_SEED = "hybrid-benchmark-2300-cv-v1"
 
 
 class VerificationError(Exception):
@@ -299,7 +304,113 @@ def verify_main():
     check("Negative pair count", len(negatives), 1380)
     check("Maximum negative score (4 decimal places)", f"{max(negatives):.4f}", "0.5331")
     check("Negative scores below 0.10", sum(value < 0.10 for value in negatives), 1375)
-    return summary["promptDigest"], overall
+
+    decision_tuned = {
+        f"decision_only_{int(round(threshold * 100)):03d}": metrics(rows, decision_predictor(threshold))
+        for threshold in DECISION_TUNED_THRESHOLDS
+    }
+    return summary["promptDigest"], overall, decision_tuned, rows
+
+
+def build_stratified_folds(rows, num_folds=CV_FOLDS, seed=CV_SEED):
+    strata = defaultdict(list)
+    for row in rows:
+        strata[(row["language"], row["subtype"])].append(row)
+
+    rng = random.Random(seed)
+    folds = [[] for _ in range(num_folds)]
+    cursor = 0
+    # Order by (subtype, language) so global round-robin balances every subtype and language per fold.
+    for key in sorted(strata, key=lambda item: (item[1], item[0])):
+        bucket = sorted(strata[key], key=lambda item: item["pairId"])
+        rng.shuffle(bucket)
+        for row in bucket:
+            folds[cursor % num_folds].append(row)
+            cursor += 1
+
+    expected_size = len(rows) // num_folds
+    all_languages = {row["language"] for row in rows}
+    all_subtypes = {row["subtype"] for row in rows}
+    seen_ids = set()
+    for index, fold in enumerate(folds):
+        check(f"CV fold {index} size", len(fold), expected_size)
+        check(f"CV fold {index} languages", len({row["language"] for row in fold}), len(all_languages))
+        check(f"CV fold {index} subtypes", len({row["subtype"] for row in fold}), len(all_subtypes))
+        for row in fold:
+            if row["pairId"] in seen_ids:
+                raise VerificationError(f"Duplicate pairId in CV folds: {row['pairId']}")
+            seen_ids.add(row["pairId"])
+    check("CV total unique pairs", len(seen_ids), len(rows))
+    return folds
+
+
+def select_cv_thresholds(train_rows, embedding_candidates):
+    best_thresholds = None
+    best_rank = None
+    for emb_th in embedding_candidates:
+        for dec_th in DECISION_GRID:
+            score_metrics = metrics(train_rows, hybrid_predictor(emb_th, dec_th))
+            if score_metrics["fp"] != 0:
+                continue
+            # Maximize F1, then minimize projected hybrid cost (higher emb_th, then higher dec_th).
+            rank = (score_metrics["f1"], emb_th, dec_th)
+            if best_rank is None or rank > best_rank:
+                best_rank = rank
+                best_thresholds = (emb_th, dec_th)
+    if best_thresholds is None:
+        raise VerificationError("No zero-FP threshold found during cross-validation")
+    return best_thresholds
+
+
+def evaluate_stratified_cv(folds, embedding_candidates):
+    fold_results = []
+    totals = Counter()
+    for fold_idx in range(len(folds)):
+        train_rows = [row for idx, fold in enumerate(folds) if idx != fold_idx for row in fold]
+        test_rows = folds[fold_idx]
+        emb_th, dec_th = select_cv_thresholds(train_rows, embedding_candidates)
+        test_metrics = metrics(test_rows, hybrid_predictor(emb_th, dec_th))
+        fold_results.append({
+            "fold": fold_idx,
+            "emb": emb_th,
+            "dec": dec_th,
+            **test_metrics,
+        })
+        for field in ("tp", "tn", "fp", "fn"):
+            totals[field] += test_metrics[field]
+
+    summary_stats = {}
+    for field in ("accuracy", "precision", "recall", "f1"):
+        values = [entry[field] for entry in fold_results]
+        summary_stats[field] = (statistics.mean(values), statistics.stdev(values))
+
+    check("CV out-of-fold total predictions", sum(totals.values()), sum(len(fold) for fold in folds))
+    return fold_results, summary_stats, totals
+
+
+def print_cv_report(title, fold_results, summary_stats, totals):
+    print(f"\n{title}")
+    print(f"{'Fold':<6} {'Selected':>12} {'Accuracy':>9} {'Precision':>10} {'Recall':>8} {'F1':>8} {'FP':>4} {'FN':>4}")
+    for entry in fold_results:
+        selected = f"{entry['emb']:.2f}/{entry['dec']:.2f}"
+        print(
+            f"{entry['fold']:<6} {selected:>12} "
+            f"{entry['accuracy']:9.2%} {entry['precision']:10.2%} "
+            f"{entry['recall']:8.2%} {entry['f1']:8.2%} "
+            f"{entry['fp']:4} {entry['fn']:4}"
+        )
+    acc_m, acc_s = summary_stats["accuracy"]
+    prec_m, prec_s = summary_stats["precision"]
+    rec_m, rec_s = summary_stats["recall"]
+    f1_m, f1_s = summary_stats["f1"]
+    print(
+        f"Mean ± Std (5 folds): "
+        f"Acc {acc_m:.2%} ± {acc_s:.2%}, "
+        f"Prec {prec_m:.2%} ± {prec_s:.2%}, "
+        f"Rec {rec_m:.2%} ± {rec_s:.2%}, "
+        f"F1 {f1_m:.2%} ± {f1_s:.2%}"
+    )
+    print(f"Total OOF (2,300 pairs): TP={totals['tp']}, TN={totals['tn']}, FP={totals['fp']}, FN={totals['fn']}")
 
 
 def edge_metrics(quality):
@@ -383,8 +494,11 @@ def verify_edge_cases(prompt_digest):
 
 def main():
     try:
-        prompt_digest, results = verify_main()
+        prompt_digest, results, decision_tuned, main_rows = verify_main()
         results.update(verify_edge_cases(prompt_digest))
+        folds = build_stratified_folds(main_rows)
+        cv_grid = evaluate_stratified_cv(folds, EMBEDDING_GRID)
+        cv_fixed = evaluate_stratified_cv(folds, (EMBEDDING_GATE,))
     except (VerificationError, OSError, ValueError, TypeError, KeyError, csv.Error) as error:
         print(f"Verification failed: {error}", file=sys.stderr)
         return 1
@@ -392,10 +506,29 @@ def main():
     print(f"{'Method':36} {'Accuracy':>9} {'F1':>8} {'FP':>4} {'FN':>4}")
     for label, row in results.items():
         print(f"{label:36} {row['accuracy']:9.2%} {row['f1']:8.2%} {row['fp']:4} {row['fn']:4}")
-    print("PASS: 2 dataset hashes, 2,300 benchmark pairs, 48 grid rows, 23 languages, 14 subtypes")
+
+    print("\nDecision-Only Tuned Baselines (from results/results.csv)")
+    print(f"{'Method':24} {'Accuracy':>9} {'Precision':>10} {'Recall':>8} {'F1':>8} {'FP':>4} {'FN':>4}")
+    for label, row in decision_tuned.items():
+        print(
+            f"{label:24} {row['accuracy']:9.2%} {row['precision']:10.2%} "
+            f"{row['recall']:8.2%} {row['f1']:8.2%} {row['fp']:4} {row['fn']:4}"
+        )
+
+    print_cv_report(
+        "Stratified 5-Fold CV — 48-Point Grid (emb 0.50..0.80 x dec 0.70..0.95, zero-FP max-F1)",
+        *cv_grid,
+    )
+    print_cv_report(
+        "Stratified 5-Fold CV — Fixed emb=0.68 (dec 0.70..0.95, zero-FP max-F1)",
+        *cv_fixed,
+    )
+
+    print("\nPASS: 2 dataset hashes, 2,300 benchmark pairs, 48 grid rows, 23 languages, 14 subtypes")
     print("PASS: 119 hybrid errors (3 embedding_filter_miss, 116 decision_fn)")
     print("PASS: negative Decision max 0.5331, 1,375/1,380 below 0.10")
     print("PASS: 120 edge cases, V1 and V3.1 sweeps at 0.90/0.85/0.80, archived V3 summary")
+    print("PASS: Decision-Only tuned baselines (0.80, 0.70) and stratified 5-fold CV (2 experiments)")
     return 0
 
 

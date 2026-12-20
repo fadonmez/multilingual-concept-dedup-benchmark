@@ -1,10 +1,34 @@
 # Linjoy hybrid benchmark for multilingual concept deduplication
 
+![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
+![Languages: 23](https://img.shields.io/badge/Languages-23-0f766e.svg)
+![Pairs: 2,300](https://img.shields.io/badge/Pairs-2%2C300-1e3a5f.svg)
+![Hybrid False Merges: 0](https://img.shields.io/badge/Hybrid%20False%20Merges-0-0f766e.svg)
+![Verification: Python 3 stdlib](https://img.shields.io/badge/Verification-Python%203%20stdlib-4f46e5.svg)
+
+> **TL;DR — Key Findings**
+> - **Zero false merges across 23 languages:** Both the conservative hybrid (`0.68 / 0.90`) and tuned hybrid (`0.68 / 0.70`) recorded **0 FP** across all 1,380 labeled negatives (max negative Decision score: `0.5331`), vs. **58 FP** for Flash Lite and **865 FP** for Vector@0.68.
+> - **Hard-negative resilience:** On `compound_edit_split` (shared sentence edit, distinct teaching points), Flash Lite dropped to **72.46%** (38 false merges); Decision and Hybrid held **100.00%**.
+> - **Scalability beats exhaustive scoring:** Decision-Only matches Hybrid's accuracy ceiling on pre-selected pairs, but Hybrid's indexed vector gate shrinks `O(N)` exhaustive comparisons to `O(K)` candidates — **>99% projected cost reduction** at 500–2,000 stored concepts.
+> - **CV-validated stability:** Stratified 5-fold cross-validation confirms consistent out-of-fold performance (**97.72% ± 0.37% F1**, **0 FP** on the 48-point grid; **97.55% ± 0.24% F1**, **0 FP** at fixed `emb = 0.68`).
+
 ## Executive Summary
 
 Linjoy deduplicates pedagogical concepts across 23 languages so equivalent teaching points share a learner-progress record. A false merge combines distinct concepts and can corrupt progress tracking. A false negative leaves equivalent concepts separate. This benchmark evaluates both outcomes and emphasizes false merges.
 
 The four architectures were evaluated on 2,300 independent pairs. Vector similarity alone retained most equivalent pairs at the retrieval threshold but made 865 false merges. Flash Lite had high recall and made 58 false merges. Decision alone and the conservative hybrid each recorded 0 false merges, with lower recall. Replaying the hybrid at 0.68/0.70 raised F1 to 97.55% with 0 false merges. The main benchmark cost **$0.235 across 207 OpenRouter requests**. The original run recorded 0 request failures and 0 Decision refusals. [Run summary](results/summary.json) · [Threshold grid](results/threshold-grid.csv)
+
+## System Architecture
+
+```mermaid
+flowchart LR
+    A["New Concept<br/>(semantic description + optional edit)"] --> B["Embedding<br/>google/gemini-embedding-2<br/>(1536d)"]
+    B --> C{"Vector Retrieval Gate<br/>cosine ≥ 0.68<br/>(99.67% recall)"}
+    C -- "Below gate" --> D["Keep Distinct<br/>(filtered at O(K) stage)"]
+    C -- "Candidate survives" --> E{"Specialized Decision Model<br/>google/gemini-decision-2<br/>(score ≥ 0.90, 0 FP)"}
+    E -- "≥ 0.90" --> F["Merge Concepts<br/>(shared progress record)"]
+    E -- "< 0.90" --> D
+```
 
 ## Evaluation Dataset (2,300 Independent Multilingual Pairs)
 
@@ -29,9 +53,11 @@ The `same` label means the two concepts are equivalent for teaching and should m
 
 ## Four-Way Architecture Comparison
 
+![Architecture Comparison](assets/architecture-comparison.svg)
+
 - **Vector similarity only** embeds each distinct description with `google/gemini-embedding-2` and applies a cosine cutoff. The 0.80 cutoff maximized F1 among the evaluated vector thresholds.
 - **Generative LLM only** passes both concepts and any supplied corrections to `google/gemini-3.1-flash-lite` and requests structured JSON decisions in batches of 20 pairs.
-- **Decision model only** applies `google/gemini-decision-2` in batches of 50 pairs and merges at a score of 0.90 or higher.
+- **Decision model only** applies `google/gemini-decision-2` in batches of 50 pairs and merges at or above the configured threshold (`0.90` conservative, or tuned `0.80` / `0.70` for a fair ceiling comparison).
 - **Linjoy hybrid** uses cosine similarity to select candidates and applies the Decision threshold to survivors. The benchmark collected Decision scores for every pair so the hybrid and threshold variants could be evaluated offline.
 
 | Method | Accuracy | Precision | Recall | F1 | FP | FN | Median batch (ms) | p95 batch (ms) | Mean ms/pair | Total USD | USD / 1K pairs |
@@ -40,17 +66,19 @@ The `same` label means the two concepts are equivalent for teaching and should m
 | Vector Similarity Only (0.80, best swept F1) | 76.65% | 64.65% | 91.85% | 75.89% | 462 | 75 | 2,896.2 | 4,026.5 | 59.5 | $0.013755 | $0.005980 |
 | Generative LLM Only (Flash Lite) | 97.39% | 94.06% | 99.78% | 96.84% | 58 | 2 | 1,548.1 | 1,751.4 | 77.9 | $0.161288 | $0.070125 |
 | Decision Model Only (0.90) | 94.91% | 100.00% | 87.28% | 93.21% | 0 | 117 | 603.2 | 1,011.7 | 13.0 | $0.060008 | $0.026090 |
+| Decision Model Only (tuned 0.80) | 97.30% | 100.00% | 93.26% | 96.51% | 0 | 62 | 603.2 | 1,011.7 | 13.0 | $0.060008 | $0.026090 |
+| Decision Model Only (tuned 0.70) | 98.22% | 100.00% | 95.54% | 97.72% | 0 | 41 | 603.2 | 1,011.7 | 13.0 | $0.060008 | $0.026090 |
 | Linjoy Hybrid (0.68 → 0.90) | 94.83% | 100.00% | 87.07% | 93.09% | 0 | 119 | 1,501.3 | 3,670.4 | 69.5 | $0.060248 | $0.026195 |
 | Linjoy Hybrid (tuned 0.68 → 0.80) | 97.17% | 100.00% | 92.93% | 96.34% | 0 | 65 | 1,501.3 | 3,670.4 | 69.5 | $0.060248 | $0.026195 |
 | Linjoy Hybrid (tuned 0.68 → 0.70) | 98.09% | 100.00% | 95.22% | 97.55% | 0 | 44 | 1,501.3 | 3,670.4 | 69.5 | $0.060248 | $0.026195 |
 
-Merge is the positive class. FP counts incorrect merges and FN counts missed merges. Accuracy, precision, recall, and F1 are displayed to two decimal places. Batch latency uses successful-request elapsed times and excludes retry and backoff time. The hybrid combines prorated elapsed times from original stage batches. Mean ms/pair is aggregate applicable batch time divided by evaluated pairs and differs from wall-clock latency for an individual query. The tuned settings share cost and latency estimates with the conservative hybrid because the embedding gate fixes which pairs reach Decision. [Run summary](results/summary.json) · [Pair-level scores](results/results.csv)
+Merge is the positive class. FP counts incorrect merges and FN counts missed merges. Accuracy, precision, recall, and F1 are displayed to two decimal places. Batch latency uses successful-request elapsed times and excludes retry and backoff time. The hybrid combines prorated elapsed times from original stage batches. Mean ms/pair is aggregate applicable batch time divided by evaluated pairs and differs from wall-clock latency for an individual query. The tuned settings share cost and latency estimates with their corresponding base configuration because the embedding gate fixes which pairs reach Decision. [Run summary](results/summary.json) · [Pair-level scores](results/results.csv)
 
 ### Retrieval and production scaling
 
 At 0.68, cosine similarity achieved **99.67% recall**, losing 3/920 equivalent pairs and removing 426/460 far pairs (92.6%). Used as a merge rule, it produced 865 false merges at 0.68 and 462 at 0.80. High similarity frequently reflects shared vocabulary, forms, or context, while a merge requires the same pedagogical distinction.
 
-Decision-Only is the accuracy ceiling for the hybrid at the same 0.90 Decision threshold on these pre-selected pairs because it scores every pair without a retrieval gate. The 0.68 gate retained 99.67% recall and cost the hybrid two additional correct merges out of 920 `same` pairs, moving accuracy from 94.91% to 94.83% with 100.00% precision for both methods. The benchmark deliberately made 80% of pairs `same` or hard `near`, so 77.48% passed the gate, and embedding both sides from scratch offset the Decision-stage savings, making the hybrid 0.4% more expensive and masking the savings of an indexed store. [Run summary](results/summary.json)
+Decision-Only is the accuracy ceiling for the hybrid at every matched threshold (`0.90`, `0.80`, and `0.70`) because it scores every pair without a retrieval gate. At `0.68`, the gate cost the hybrid only 2–3 additional missed merges out of 920 `same` pairs (e.g., `98.22%` → `98.09%` accuracy at `0.70`) with `100.00%` precision throughout. Hybrid's architectural value is therefore **not** beating Decision-Only on pre-selected pairs — it is turning `O(N)` exhaustive comparisons into `O(K)` candidate scoring in an indexed store. Because the benchmark deliberately made 80% of pairs `same` or hard `near`, 77.48% passed the gate, and embedding both sides from scratch offset the Decision-stage savings, making the hybrid 0.4% more expensive on this static pair set and masking the savings of an indexed store. [Run summary](results/summary.json)
 
 #### Production Scaling Projection
 
@@ -74,6 +102,8 @@ The projection uses the unrounded rates from the benchmark totals. Embeddings co
 *Decision’s fixed state-prompt overhead is spread over fewer pairs in a 15-pair batch, so its actual per-pair cost can be slightly higher than the 50-pair benchmark average used here.*
 
 ## Hard-Negative & Failure Analysis
+
+![Subtype Breakdown](assets/subtype-breakdown.svg)
 
 The subtype table reports accuracy. Within negative subtypes, each error is a false merge. Within positive subtypes, each error is a missed merge. Conservative results come from the subtype CSV. The tuned columns reapply the thresholds to the pair-level scores. [Subtype metrics](results/subtypes.csv) · [Pair-level scores](results/results.csv)
 
@@ -99,7 +129,9 @@ The subtype table reports accuracy. Within negative subtypes, each error is a fa
 - **Decision V3.1 scores showed a margin on labeled negatives.** The maximum score among all 1,380 negatives was `0.5331`. Of those negatives, 1,375/1,380 scored below `0.10`. This is an observed score distribution on the locked corpus. [Pair-level scores](results/results.csv)
 - **The conservative hybrid's 119 errors were all missed merges.** The 3 `embedding_filter_miss` rows had cosine scores from `0.6656` to `0.6778`. The other 116 were `decision_fn` rows that passed the gate and scored below the Decision cutoff. The largest groups were `grammar_paraphrase` (34), `grammar_with_edits` (24), `one_sided_edit_same` (22), and `lexical_vs_complement_same` (18). [Hybrid error rows](results/errors-hybrid.csv)
 
-## Two-Dimensional Threshold Optimization with Saved Scores
+## Threshold Optimization & Cross-Validation
+
+![Threshold Trade-off](assets/threshold-tradeoff.svg)
 
 The two-dimensional grid replays both cutoffs against the stored scores and incurs zero additional API cost. With the embedding threshold held at 0.68, lowering the Decision threshold changes merge outcomes while leaving candidate volume and projected API cost constant. [Threshold grid](results/threshold-grid.csv)
 
@@ -113,10 +145,20 @@ The two-dimensional grid replays both cutoffs against the stored scores and incu
 | 0.68 | 0.70 | 98.09% | 100.00% | 95.22% | 97.55% | 0 | 44 | 77.48% | $0.026195 |
 
 - **Conservative production setting (0.68/0.90)** yielded 93.09% F1 and 0 false merges.
+- **Next candidate (0.68/0.85)** cut missed merges by 33.6% (`119` → `79` FN) at 95.51% F1 and 0 false merges.
 - **Balanced setting (0.68/0.80)** yielded 96.34% F1 and 0 false merges at the same estimated cost.
 - **Peak swept F1 (0.65/0.70)** reached 97.72% with 0 false merges and a pass rate of 81.22%. This setting had the lowest projected cost among the tied peak-F1 points.
 
-The grid selects operating points on the evaluation corpus itself. Validate a lower Decision cutoff on independently labeled production-log samples before lowering the conservative 0.90 production setting.
+### Stratified 5-Fold Cross-Validation (Held-Out)
+
+To test whether threshold selection overfits the evaluation set, [`verify_metrics.py`](verify_metrics.py) runs deterministic stratified 5-fold cross-validation (`460` pairs/fold, every fold containing all 23 languages and all 14 subtypes, seed `hybrid-benchmark-2300-cv-v1`). On each 1,840-pair training split, the selector chooses the zero-FP operating point maximizing F1 (tie-broken by highest embedding threshold, then highest Decision threshold) and evaluates it strictly on the unseen 460-pair fold.
+
+| CV Experiment | Selected in all 5 folds | Mean Accuracy ± Std | Mean Precision ± Std | Mean Recall ± Std | Mean F1 ± Std | Total OOF FP | Total OOF FN |
+| --- | :---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 48-point grid (`emb 0.50..0.80 × dec 0.70..0.95`) | `0.65 / 0.70` (5/5) | 98.22% ± 0.28% | 100.00% ± 0.00% | 95.54% ± 0.70% | 97.72% ± 0.37% | 0 | 41 |
+| Fixed embedding gate (`emb = 0.68`, `dec 0.70..0.95`) | `0.68 / 0.70` (5/5) | 98.09% ± 0.18% | 100.00% ± 0.00% | 95.22% ± 0.45% | 97.55% ± 0.24% | 0 | 44 |
+
+Out-of-fold results match the full-set numbers with low variance across all five folds, showing no threshold-selection instability on this corpus. Note that `0.70` is the lower edge of the swept Decision grid (`[0.70..0.95]`) and every labeled negative in the synthetic dataset scored `≤ 0.5331`; real production traffic may contain harder ambiguous pairs, so lowering the conservative `0.90` production cutoff still requires validation on independently labeled production-log samples.
 
 ## Multilingual Consistency (23 Languages)
 
@@ -165,10 +207,46 @@ The targeted audit caught the `compound_edit_same` regression from 100.00% in V1
 - **Synthetic labels.** LLM authorship and automated cross-side checks give controlled coverage of known failure modes. Human linguists have yet to verify labels, idiomaticity, and pedagogical distinctions. The observed false-positive rate is specific to the sampled negatives.
 - **Pair mix.** The corpus is 40% same, 40% hard-near, and 20% far. The production scaling argument assumes database retrieval is dominated by far pairs. The benchmark measures synthetic-pair discrimination, and production prevalence can materially change precision and the cost of candidate review.
 - **API measurements.** Spend and latency come from a single run. Hybrid costs estimate the retained share of Decision spend, plus the measured embedding spend. Actual filtered batches may have different overhead, token mix, provider routing, or latency. The estimates cover model API charges. Retrieval infrastructure and end-to-end application latency were outside the measurement scope.
-- **Threshold selection.** The score sweep uses the same examples as the primary evaluation. Tuned results need separate validation on production traffic.
+- **Threshold selection.** While stratified 5-fold cross-validation confirms consistent out-of-fold results on this synthetic corpus, tuned thresholds below `0.90` still require validation on human-labeled production traffic.
+
+### Reproducibility & Independent Verification
+
+All three scripts use **only the Python 3 standard library** (zero third-party packages required). Run them from the repository root:
+
+1. **Verify saved metrics, tuned Decision baselines, and stratified 5-fold CV (0 API cost):**
+
+   ```sh
+   python3 verify_metrics.py
+   ```
+
+   Checks locked SHA-256 dataset digests, replays all classifications, 48-point threshold grid, error counts, language/subtype breakdowns, edge-case ablation summaries, tuned `Decision-Only` (`0.80` / `0.70`) baselines, and both 5-fold cross-validation experiments.
+
+2. **Regenerate all three publication SVG charts directly from `results/` (0 API cost):**
+
+   ```sh
+   python3 generate_charts.py
+   ```
+
+3. **Re-run the 4-way benchmark independently against OpenRouter (optional):**
+
+   ```sh
+   # Validate dataset, prompt schema, batch counts, and cost estimate (0 API calls)
+   python3 run_benchmark.py --dry-run
+
+   # Execute with your own API key and prompt template
+   OPENROUTER_API_KEY=... python3 run_benchmark.py \
+     --prompt-file prompts/example_prompt.json \
+     --out-dir runs/custom \
+     --max-cost 1.00
+   ```
+
+   Linjoy's proprietary production prompt (digest `e8c07cbc...`) is intentionally omitted from this public repository. [`prompts/example_prompt.json`](prompts/example_prompt.json) provides a generic, open-source template illustrating the expected schema so anyone can reproduce or adapt the 4-way experiment with their own instructions and OpenRouter key.
+
+### Artifact Inventory
 
 | Artifact | Contents |
 | --- | --- |
+| [`LICENSE`](LICENSE) | MIT License |
 | [`dataset/pairs.json`](dataset/pairs.json) | Locked labeled pair inputs with descriptions and optional corrections |
 | [`dataset/manifest.json`](dataset/manifest.json) | Dataset hash, label distributions, uniqueness, overlap checks, and audit counts |
 | [`results/results.csv`](results/results.csv) | Pair labels, cosine similarities, model scores, and predictions |
@@ -180,14 +258,16 @@ The targeted audit caught the `compound_edit_same` regression from 100.00% in V1
 | [`step1-edge-cases/pairs.json`](step1-edge-cases/pairs.json) | Locked labels and inputs for the 120 edge cases |
 | [Edge-case comparison CSV](step1-edge-cases/comparison.csv) and [JSON](step1-edge-cases/comparison.json) | Pair-level V1 and V3.1 scores and decisions |
 | [Current edge-case summary](step1-edge-cases/summary.json) and [archived edge-case summary](step1-edge-cases/archive-v3/summary.json) | Prompt ablation metrics for the active and archived comparisons |
-| [`verify_metrics.py`](verify_metrics.py) | Standalone verifier for dataset hashes and published metrics |
+| [`verify_metrics.py`](verify_metrics.py) | Standalone verifier for hashes, metrics, tuned Decision baselines, and 5-fold CV |
+| [`generate_charts.py`](generate_charts.py) | Pure-stdlib SVG chart generator reading directly from `results/` |
+| [`run_benchmark.py`](run_benchmark.py) | Standalone OpenRouter runner with dry-run, caching, retry, and budget guard |
+| [`prompts/example_prompt.json`](prompts/example_prompt.json) | Generic open-source prompt template for reproducible runs |
+| [`assets/architecture-comparison.svg`](assets/architecture-comparison.svg) | Quality vs. false-merge safety and cost comparison chart |
+| [`assets/subtype-breakdown.svg`](assets/subtype-breakdown.svg) | 14-subtype accuracy breakdown highlighting hard-negative failures |
+| [`assets/threshold-tradeoff.svg`](assets/threshold-tradeoff.svg) | Fixed `emb = 0.68` threshold trade-off curve with operating-point callouts |
 
-### Reproducibility
+### Next Steps / Roadmap
 
-From the repository root, run this command with Python 3. It uses only the standard library and reads the included CSV and JSON files.
-
-```sh
-python3 verify_metrics.py
-```
-
-The verifier checks the locked dataset digests and replays classifications, threshold sweeps, error counts, and language and subtype metrics from the saved scores. It recomputes the V1 and V3.1 edge-case metrics from the comparison CSV and checks the archived V3 summary against its recorded counts and published ablation results. Grid cost projections use the recorded stage spend. Spend and latency are measurements from the original API run.
+- **Human linguist audit:** Sample and double-annotate anonymized real learner concept pairs across languages to measure agreement against the synthetic labels and estimate real-world precision.
+- **End-to-end retrieval benchmark:** Measure vector-database indexing, recall, query latency, and batch-repacking overhead under realistic store sizes (`N = 500` to `10,000+`) dominated by `far` candidates.
+- **Production threshold calibration:** Shadow-log pairs falling in the `[0.85, 0.90)` Decision band on live traffic to confirm zero false merges before relaxing the conservative `0.90` production cutoff.

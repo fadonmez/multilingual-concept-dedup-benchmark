@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 650" width="1020" height="650" role="img" aria-label="Accuracy across all 14 subtypes grouped by same, near hard negatives, and far negatives" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="1018" height="648" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="30.0" y="36.0" font-size="18" font-weight="700" fill="#111827" text-anchor="start">Subtype Accuracy Breakdown (All 14 Subtypes)</text>
+<text x="30.0" y="56.0" font-size="12" font-weight="400" fill="#4b5563" text-anchor="start">Positive subtypes measure recall (errors = FN); negative subtypes measure specificity (errors = FP)</text>
+<rect x="30" y="71" width="12" height="8" rx="2" fill="#94a3b8"/>
+<text x="47.0" y="79.0" font-size="11" font-weight="500" fill="#4b5563" text-anchor="start">Vector @ 0.68</text>
+<rect x="165" y="71" width="12" height="8" rx="2" fill="#d97706"/>
+<text x="182.0" y="79.0" font-size="11" font-weight="500" fill="#4b5563" text-anchor="start">Flash Lite</text>
+<rect x="300" y="71" width="12" height="8" rx="2" fill="#2563eb"/>
+<text x="317.0" y="79.0" font-size="11" font-weight="500" fill="#4b5563" text-anchor="start">Hybrid 0.68 / 0.90</text>
+<rect x="435" y="71" width="12" height="8" rx="2" fill="#0f766e"/>
+<text x="452.0" y="79.0" font-size="11" font-weight="500" fill="#4b5563" text-anchor="start">Hybrid 0.68 / 0.70</text>
+<text x="278.0" y="98.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">0%</text>
+<text x="396.0" y="98.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">25%</text>
+<text x="514.0" y="98.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">50%</text>
+<text x="632.0" y="98.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">75%</text>
+<text x="750.0" y="98.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">100%</text>
+<rect x="26" y="104" width="968" height="21" rx="4" fill="#f9fafb"/>
+<rect x="26" y="104" width="4" height="21" rx="2" fill="#2563eb"/>
+<text x="38.0" y="118.2" font-size="10.5" font-weight="700" fill="#111827" text-anchor="start">SAME — Equivalent pairs (6 subtypes, error = missed merge / FN)</text>
+<rect x="26" y="323" width="968" height="21" rx="4" fill="#f9fafb"/>
+<rect x="26" y="323" width="4" height="21" rx="2" fill="#dc2626"/>
+<text x="38.0" y="337.2" font-size="10.5" font-weight="700" fill="#111827" text-anchor="start">NEAR — Hard negatives (6 subtypes, error = false merge / FP)</text>
+<rect x="26" y="542" width="968" height="21" rx="4" fill="#f9fafb"/>
+<rect x="26" y="542" width="4" height="21" rx="2" fill="#6b7280"/>
+<text x="38.0" y="556.2" font-size="10.5" font-weight="700" fill="#111827" text-anchor="start">FAR — Easy negatives (2 subtypes, error = false merge / FP)</text>
+<line x1="278.0" y1="104" x2="278.0" y2="627" stroke="#d1d5db" stroke-width="1"/>
+<line x1="396.0" y1="104" x2="396.0" y2="627" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="514.0" y1="104" x2="514.0" y2="627" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="632.0" y1="104" x2="632.0" y2="627" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="750.0" y1="104" x2="750.0" y2="627" stroke="#d1d5db" stroke-width="1.2"/>
+<text x="242.0" y="146.0" font-size="10.5" font-weight="500" fill="#111827" text-anchor="end">compound_edit_same</text>
+<text x="270.0" y="146.0" font-size="9.2" font-weight="400" fill="#6b7280" text-anchor="end">n=92</text>
+<rect x="278" y="132.4" width="472.0" height="5.0" rx="1.8" fill="#94a3b8"/>
+<rect x="278" y="138.8" width="466.9" height="5.0" rx="1.8" fill="#d97706"/>
+<rect x="278" y="145.2" width="405.3" height="5.0" rx="1.8" fill="#2563eb"/>
+<rect x="278" y="151.6" width="461.7" height="5.0" rx="1.8" fill="#0f766e"/>
+<line x1="28" y1="159" x2="750" y2="159" stroke="#f3f4f6" stroke-width="0.7"/>
+<text x="242.0" y="177.0" font-size="10.5" font-weight="500" fill="#111827" text-anchor="end">grammar_paraphrase</text>
+<text x="270.0" y="177.0" font-size="9.2" font-weight="400" fill="#6b7280" text-anchor="end">n=184</text>
+<rect x="278" y="163.4" width="472.0" height="5.0" rx="1.8" fill="#94a3b8"/>
+<rect x="278" y="169.8" width="472.0" height="5.0" rx="1.8" fill="#d97706"/>
+<rect x="278" y="176.2" width="384.8" height="5.0" rx="1.8" fill="#2563eb"/>
+<rect x="278" y="182.6" width="454.0" height="5.0" rx="1.8" fill="#0f766e"/>
+<text x="762.0" y="177.0" font-size="9.4" font-weight="600" fill="#0f766e" text-anchor="start">Hybrid: 81.5% → 96.2% at 0.70</text>
+<line x1="28" y1="190" x2="750" y2="190" stroke="#f3f4f6" stroke-width="0.7"/>
+<text x="242.0" y="208.0" font-size="10.5" font-weight="500" fill="#111827" text-anchor="end">grammar_with_edits</text>
+<text x="270.0" y="208.0" font-size="9.2" font-weight="400" fill="#6b7280" text-anchor="end">n=230</text>
+<rect x="278" y="194.4" width="465.8" height="5.0" rx="1.8" fill="#94a3b8"/>
+<rect x="278" y="200.8" width="469.9" height="5.0" rx="1.8" fill="#d97706"/>
+<rect x="278" y="207.2" width="416.6" height="5.0" rx="1.8" fill="#2563eb"/>
+<rect x="278" y="213.6" width="447.4" height="5.0" rx="1.8" fill="#0f766e"/>
+<line x1="28" y1="221" x2="750" y2="221" stroke="#f3f4f6" stroke-width="0.7"/>
+<text x="242.0" y="239.0" font-size="10.5" font-weight="500" fill="#111827" text-anchor="end">lexical_paraphrase</text>
+<text x="270.0" y="239.0" font-size="9.2" font-weight="400" fill="#6b7280" text-anchor="end">n=230</text>
+<rect x="278" y="225.4" width="472.0" height="5.0" rx="1.8" fill="#94a3b8"/>
+<rect x="278" y="231.8" width="472.0" height="5.0" rx="1.8" fill="#d97706"/>
+<rect x="278" y="238.2" width="461.7" height="5.0" rx="1.8" fill="#2563eb"/>
+<rect x="278" y="244.6" width="467.9" height="5.0" rx="1.8" fill="#0f766e"/>
+<line x1="28" y1="252" x2="750" y2="252" stroke="#f3f4f6" stroke-width="0.7"/>
+<text x="242.0" y="270.0" font-size="10.5" font-weight="500" fill="#111827" text-anchor="end">lexical_vs_complement_same</text>
+<text x="270.0" y="270.0" font-size="9.2" font-weight="400" fill="#6b7280" text-anchor="end">n=92</text>
+<rect x="278" y="256.4" width="472.0" height="5.0" rx="1.8" fill="#94a3b8"/>
+<rect x="278" y="262.8" width="472.0" height="5.0" rx="1.8" fill="#d97706"/>
+<rect x="278" y="269.2" width="379.7" height="5.0" rx="1.8" fill="#2563eb"/>
+<rect x="278" y="275.6" width="415.6" height="5.0" rx="1.8" fill="#0f766e"/>
+<line x1="28" y1="283" x2="750" y2="283" stroke="#f3f4f6" stroke-width="0.7"/>
+<text x="242.0" y="301.0" font-size="10.5" font-weight="500" fill="#111827" text-anchor="end">one_sided_edit_same</text>
+<text x="270.0" y="301.0" font-size="9.2" font-weight="400" fill="#6b7280" text-anchor="end">n=92</text>
+<rect x="278" y="287.4" width="472.0" height="5.0" rx="1.8" fill="#94a3b8"/>
+<rect x="278" y="293.8" width="472.0" height="5.0" rx="1.8" fill="#d97706"/>
+<rect x="278" y="300.2" width="359.1" height="5.0" rx="1.8" fill="#2563eb"/>
+<rect x="278" y="306.6" width="420.7" height="5.0" rx="1.8" fill="#0f766e"/>
+<text x="762.0" y="301.0" font-size="9.4" font-weight="600" fill="#0f766e" text-anchor="start">Hybrid: 76.1% → 89.1% at 0.70</text>
+<line x1="28" y1="314" x2="750" y2="314" stroke="#f3f4f6" stroke-width="0.7"/>
+<text x="242.0" y="365.0" font-size="10.5" font-weight="500" fill="#111827" text-anchor="end">close_grammar_or_role_contrast</text>
+<text x="270.0" y="365.0" font-size="9.2" font-weight="400" fill="#6b7280" text-anchor="end">n=138</text>
+<rect x="278" y="351.4" width="27.4" height="5.0" rx="1.8" fill="#94a3b8"/>
+<rect x="278" y="357.8" width="451.5" height="5.0" rx="1.8" fill="#d97706"/>
+<rect x="278" y="364.2" width="472.0" height="5.0" rx="1.8" fill="#2563eb"/>
+<rect x="278" y="370.6" width="472.0" height="5.0" rx="1.8" fill="#0f766e"/>
+<text x="762.0" y="365.0" font-size="9.4" font-weight="500" fill="#0f766e" text-anchor="start">Hybrid 100.0% (0 FP)</text>
+<line x1="28" y1="378" x2="750" y2="378" stroke="#f3f4f6" stroke-width="0.7"/>
+<text x="242.0" y="396.0" font-size="10.5" font-weight="500" fill="#111827" text-anchor="end">compound_edit_split</text>
+<text x="270.0" y="396.0" font-size="9.2" font-weight="400" fill="#6b7280" text-anchor="end">n=138</text>
+<rect x="278" y="382.4" width="242.8" height="5.0" rx="1.8" fill="#94a3b8"/>
+<rect x="278" y="388.8" width="342.0" height="5.0" rx="1.8" fill="#d97706"/>
+<rect x="278" y="395.2" width="472.0" height="5.0" rx="1.8" fill="#2563eb"/>
+<rect x="278" y="401.6" width="472.0" height="5.0" rx="1.8" fill="#0f766e"/>
+<text x="762.0" y="396.0" font-size="9.4" font-weight="600" fill="#d97706" text-anchor="start">Flash Lite 72.5% (38 FP) vs Hybrid 100%</text>
+<line x1="28" y1="409" x2="750" y2="409" stroke="#f3f4f6" stroke-width="0.7"/>
+<text x="242.0" y="427.0" font-size="10.5" font-weight="500" fill="#111827" text-anchor="end">one_sided_edit_distinct</text>
+<text x="270.0" y="427.0" font-size="9.2" font-weight="400" fill="#6b7280" text-anchor="end">n=92</text>
+<rect x="278" y="413.4" width="5.1" height="5.0" rx="1.8" fill="#94a3b8"/>
+<rect x="278" y="419.8" width="466.9" height="5.0" rx="1.8" fill="#d97706"/>
+<rect x="278" y="426.2" width="472.0" height="5.0" rx="1.8" fill="#2563eb"/>
+<rect x="278" y="432.6" width="472.0" height="5.0" rx="1.8" fill="#0f766e"/>
+<text x="762.0" y="427.0" font-size="9.4" font-weight="500" fill="#0f766e" text-anchor="start">Hybrid 100.0% (0 FP)</text>
+<line x1="28" y1="440" x2="750" y2="440" stroke="#f3f4f6" stroke-width="0.7"/>
+<text x="242.0" y="458.0" font-size="10.5" font-weight="500" fill="#111827" text-anchor="end">polysemy_distinct</text>
+<text x="270.0" y="458.0" font-size="9.2" font-weight="400" fill="#6b7280" text-anchor="end">n=138</text>
+<rect x="278" y="444.4" width="2.0" height="5.0" rx="1.8" fill="#94a3b8"/>
+<rect x="278" y="450.8" width="472.0" height="5.0" rx="1.8" fill="#d97706"/>
+<rect x="278" y="457.2" width="472.0" height="5.0" rx="1.8" fill="#2563eb"/>
+<rect x="278" y="463.6" width="472.0" height="5.0" rx="1.8" fill="#0f766e"/>
+<text x="762.0" y="458.0" font-size="9.4" font-weight="600" fill="#dc2626" text-anchor="start">Vector 0.0% (138 FP) vs Hybrid 100%</text>
+<line x1="28" y1="471" x2="750" y2="471" stroke="#f3f4f6" stroke-width="0.7"/>
+<text x="242.0" y="489.0" font-size="10.5" font-weight="500" fill="#111827" text-anchor="end">same_form_diff_function</text>
+<text x="270.0" y="489.0" font-size="9.2" font-weight="400" fill="#6b7280" text-anchor="end">n=230</text>
+<rect x="278" y="475.4" width="16.4" height="5.0" rx="1.8" fill="#94a3b8"/>
+<rect x="278" y="481.8" width="461.7" height="5.0" rx="1.8" fill="#d97706"/>
+<rect x="278" y="488.2" width="472.0" height="5.0" rx="1.8" fill="#2563eb"/>
+<rect x="278" y="494.6" width="472.0" height="5.0" rx="1.8" fill="#0f766e"/>
+<text x="762.0" y="489.0" font-size="9.4" font-weight="600" fill="#dc2626" text-anchor="start">Vector 3.5% (222 FP) vs Hybrid 100%</text>
+<line x1="28" y1="502" x2="750" y2="502" stroke="#f3f4f6" stroke-width="0.7"/>
+<text x="242.0" y="520.0" font-size="10.5" font-weight="500" fill="#111827" text-anchor="end">synonym_distinct</text>
+<text x="270.0" y="520.0" font-size="9.2" font-weight="400" fill="#6b7280" text-anchor="end">n=184</text>
+<rect x="278" y="506.4" width="2.6" height="5.0" rx="1.8" fill="#94a3b8"/>
+<rect x="278" y="512.8" width="451.5" height="5.0" rx="1.8" fill="#d97706"/>
+<rect x="278" y="519.2" width="472.0" height="5.0" rx="1.8" fill="#2563eb"/>
+<rect x="278" y="525.6" width="472.0" height="5.0" rx="1.8" fill="#0f766e"/>
+<text x="762.0" y="520.0" font-size="9.4" font-weight="600" fill="#dc2626" text-anchor="start">Vector 0.5% (183 FP) vs Hybrid 100%</text>
+<line x1="28" y1="533" x2="750" y2="533" stroke="#f3f4f6" stroke-width="0.7"/>
+<text x="242.0" y="584.0" font-size="10.5" font-weight="500" fill="#111827" text-anchor="end">far_description_only</text>
+<text x="270.0" y="584.0" font-size="9.2" font-weight="400" fill="#6b7280" text-anchor="end">n=230</text>
+<rect x="278" y="570.4" width="457.6" height="5.0" rx="1.8" fill="#94a3b8"/>
+<rect x="278" y="576.8" width="472.0" height="5.0" rx="1.8" fill="#d97706"/>
+<rect x="278" y="583.2" width="472.0" height="5.0" rx="1.8" fill="#2563eb"/>
+<rect x="278" y="589.6" width="472.0" height="5.0" rx="1.8" fill="#0f766e"/>
+<text x="762.0" y="584.0" font-size="9.4" font-weight="500" fill="#0f766e" text-anchor="start">Hybrid 100.0% (0 FP)</text>
+<line x1="28" y1="597" x2="750" y2="597" stroke="#f3f4f6" stroke-width="0.7"/>
+<text x="242.0" y="615.0" font-size="10.5" font-weight="500" fill="#111827" text-anchor="end">far_with_edits</text>
+<text x="270.0" y="615.0" font-size="9.2" font-weight="400" fill="#6b7280" text-anchor="end">n=230</text>
+<rect x="278" y="601.4" width="416.6" height="5.0" rx="1.8" fill="#94a3b8"/>
+<rect x="278" y="607.8" width="472.0" height="5.0" rx="1.8" fill="#d97706"/>
+<rect x="278" y="614.2" width="472.0" height="5.0" rx="1.8" fill="#2563eb"/>
+<rect x="278" y="620.6" width="472.0" height="5.0" rx="1.8" fill="#0f766e"/>
+<text x="762.0" y="615.0" font-size="9.4" font-weight="500" fill="#0f766e" text-anchor="start">Hybrid 100.0% (0 FP)</text>
+<line x1="28" y1="628" x2="750" y2="628" stroke="#f3f4f6" stroke-width="0.7"/>
+<text x="278.0" y="641.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">0%</text>
+<text x="396.0" y="641.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">25%</text>
+<text x="514.0" y="641.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">50%</text>
+<text x="632.0" y="641.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">75%</text>
+<text x="750.0" y="641.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">100%</text>
+<text x="30.0" y="632.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="start">Source: results/subtypes.csv &amp; results/results.csv. Both Hybrid settings maintain 100.00% accuracy (0 false merges) on all 8 negative subtypes.</text>
+</svg>
