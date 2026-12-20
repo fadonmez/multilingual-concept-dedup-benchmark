@@ -1,0 +1,95 @@
+{
+  "createdAt": "2026-12-20T17:11:07Z",
+  "totalPairs": 2300,
+  "pairsSha256": "53b4e4c281e62a40f8756d9c1479af34b171a45d82af10d8c760549fdcecc4e9",
+  "languageCounts": {
+    "AR": 100,
+    "AZ": 100,
+    "DE": 100,
+    "EL": 100,
+    "EN": 100,
+    "ES": 100,
+    "FR": 100,
+    "HI": 100,
+    "ID": 100,
+    "IT": 100,
+    "JA": 100,
+    "KO": 100,
+    "MS": 100,
+    "NL": 100,
+    "PL": 100,
+    "PT": 100,
+    "RU": 100,
+    "SV": 100,
+    "TH": 100,
+    "TR": 100,
+    "UK": 100,
+    "VI": 100,
+    "ZH": 100
+  },
+  "categoryCounts": {
+    "far": 460,
+    "near": 920,
+    "same": 920
+  },
+  "subtypeCounts": {
+    "close_grammar_or_role_contrast": 138,
+    "compound_edit_same": 92,
+    "compound_edit_split": 138,
+    "far_description_only": 230,
+    "far_with_edits": 230,
+    "grammar_paraphrase": 184,
+    "grammar_with_edits": 230,
+    "lexical_paraphrase": 230,
+    "lexical_vs_complement_same": 92,
+    "one_sided_edit_distinct": 92,
+    "one_sided_edit_same": 92,
+    "polysemy_distinct": 138,
+    "same_form_diff_function": 230,
+    "synonym_distinct": 184
+  },
+  "modeCounts": {
+    "description_only": 966,
+    "one_sided_edit": 184,
+    "with_edits": 1150
+  },
+  "expectedCounts": {
+    "distinct": 1380,
+    "merge": 920
+  },
+  "uniqueDescriptions": 4600,
+  "uniqueCorrections": 2346,
+  "auditChecks": {
+    "uniquePairIds": 2300,
+    "canonicalOrder": true,
+    "exactCountsPerLanguage": true,
+    "totalCorrections": 2484,
+    "noOpEdits": 0,
+    "badMarkup": 0,
+    "priorCorpusOverlaps": {
+      "linjoy-decision-4600": {
+        "descriptions": 0,
+        "corrections": 0,
+        "pairs": 0,
+        "sentenceEdits": 0
+      },
+      "linjoy-decision-pilot-20261220": {
+        "descriptions": 0,
+        "corrections": 0,
+        "pairs": 0,
+        "sentenceEdits": 0
+      },
+      "step1-edge-cases": {
+        "descriptions": 0,
+        "corrections": 0,
+        "pairs": 0,
+        "sentenceEdits": 0
+      }
+    },
+    "pairsReviewedForDescriptionAlignment": 1150,
+    "descriptionsReviewedForAlignment": 2300,
+    "pairsFixed": 99,
+    "descriptionsFixed": 102,
+    "crossSideDescriptionCorrectionMismatches": 0
+  }
+}

@@ -1,0 +1,1737 @@
+[
+  {
+    "pairId": "E001",
+    "language": "EN",
+    "edgeCaseType": "compound_edit_same",
+    "expected": "merge",
+    "rationale": "Both lessons select the simple past for a completed inspection or check at a finished time. The turbine sentence also supplies an article.",
+    "conceptA": {
+      "semanticDescription": "Use the simple past for a completed action located at a finished time such as yesterday.",
+      "correction": "Yesterday we [inspect turbine -> inspected a turbine] before lunch."
+    },
+    "conceptB": {
+      "semanticDescription": "A time expression such as last Friday places a completed check in the past and calls for the simple past form checked.",
+      "correction": "Last Friday I [check -> checked] the emergency lights."
+    }
+  },
+  {
+    "pairId": "E002",
+    "language": "TR",
+    "edgeCaseType": "compound_edit_same",
+    "expected": "merge",
+    "rationale": "Both edits mark the place where someone is staying with the locative. The first also repairs person agreement.",
+    "conceptA": {
+      "semanticDescription": "Use the locative ending -da or -de on the place where someone is staying.",
+      "correction": "Biz iki gündür [bu oda kalıyorum -> bu odada kalıyoruz]."
+    },
+    "conceptB": {
+      "semanticDescription": "With kalmak, the place that provides lodging takes the locative, as in evinde.",
+      "correction": "Bir süre [ablamın evi -> ablamın evinde] kaldım."
+    }
+  },
+  {
+    "pairId": "E003",
+    "language": "ES",
+    "edgeCaseType": "compound_edit_same",
+    "expected": "merge",
+    "rationale": "Both corrections make the adjective agree with a feminine plural noun. The keys sentence also supplies the definite article.",
+    "conceptA": {
+      "semanticDescription": "An adjective modifying a feminine plural noun takes the feminine plural form, as in oxidadas.",
+      "correction": "Encontré [llaves oxidado -> las llaves oxidadas] que habías perdido."
+    },
+    "conceptB": {
+      "semanticDescription": "Use oxidadas to describe multiple items named by a feminine noun such as bisagras.",
+      "correction": "El carpintero cambió las bisagras [oxidado -> oxidadas] del armario."
+    }
+  },
+  {
+    "pairId": "E004",
+    "language": "DE",
+    "edgeCaseType": "compound_edit_same",
+    "expected": "merge",
+    "rationale": "Both corrections mark the recipient of an explanation with the dative. The first also fixes the article of the thing explained.",
+    "conceptA": {
+      "semanticDescription": "With erklären, the person receiving the explanation is a dative object.",
+      "correction": "Der Mechaniker erklärte [den Kundin ein -> der Kundin einen] ungewöhnlichen Defekt."
+    },
+    "conceptB": {
+      "semanticDescription": "Use der before feminine singular Kundin when she is the recipient of an explanation, since erklären puts the recipient in the dative.",
+      "correction": "Die Meisterin erklärte [die -> der] Kundin, wie das neue Schloss funktioniert."
+    }
+  },
+  {
+    "pairId": "E005",
+    "language": "FR",
+    "edgeCaseType": "compound_edit_same",
+    "expected": "merge",
+    "rationale": "Both edits supply avons with nous. The first also changes the article to match consigne.",
+    "conceptA": {
+      "semanticDescription": "Use avons as the auxiliary with nous in a passé composé built with avoir.",
+      "correction": "Nous [a transmis le -> avons transmis la] consigne au gardien."
+    },
+    "conceptB": {
+      "semanticDescription": "The auxiliary avoir agrees with the subject nous in the passé composé, yielding avons.",
+      "correction": "Nous [a -> avons] vérifié le verrou avant de partir."
+    }
+  },
+  {
+    "pairId": "E006",
+    "language": "IT",
+    "edgeCaseType": "compound_edit_same",
+    "expected": "merge",
+    "rationale": "Both edits select essere as the perfect auxiliary of arrivare. The first also makes precise agree with ore.",
+    "conceptA": {
+      "semanticDescription": "Use essere to form the passato prossimo of arrivare.",
+      "correction": "Marta [ha arrivato alle otto precisi -> è arrivata alle otto precise]."
+    },
+    "conceptB": {
+      "semanticDescription": "For a singular subject that has arrived, the compound past of arrivare uses è as its auxiliary.",
+      "correction": "Il pacco [ha arrivato -> è arrivato] prima di mezzogiorno."
+    }
+  },
+  {
+    "pairId": "E007",
+    "language": "PT",
+    "edgeCaseType": "compound_edit_same",
+    "expected": "merge",
+    "rationale": "Both corrections select the feminine article for pressão. One also fixes subject–verb agreement.",
+    "conceptA": {
+      "semanticDescription": "Use the feminine definite article a with the noun pressão, which is grammatically feminine.",
+      "correction": "Ontem, as técnicas [verificou o -> verificaram a] pressão da caldeira."
+    },
+    "conceptB": {
+      "semanticDescription": "The definite article agrees with the gender of pressão, so the singular phrase is a pressão.",
+      "correction": "O alarme disparou quando [o -> a] pressão caiu."
+    }
+  },
+  {
+    "pairId": "E008",
+    "language": "RU",
+    "edgeCaseType": "compound_edit_same",
+    "expected": "merge",
+    "rationale": "Both corrections use моя with a feminine singular noun. The first also changes the verb to the past tense.",
+    "conceptA": {
+      "semanticDescription": "Use моя as the nominative singular form of the possessive мой before a feminine noun.",
+      "correction": "Вчера [мой сестра отправит -> моя сестра отправила] посылку в Казань."
+    },
+    "conceptB": {
+      "semanticDescription": "A feminine singular subject noun like ученица requires the feminine form моя of the first-person possessive.",
+      "correction": "На репетицию пришла [мой -> моя] ученица."
+    }
+  },
+  {
+    "pairId": "E009",
+    "language": "JA",
+    "edgeCaseType": "compound_edit_same",
+    "expected": "merge",
+    "rationale": "Both corrections mark a clock time with に. The first also marks the arriving person as the subject.",
+    "conceptA": {
+      "semanticDescription": "Use に after a specified hour to indicate when an event takes place.",
+      "correction": "明日の午前九時[で技師を来ます -> に技師が来ます]。"
+    },
+    "conceptB": {
+      "semanticDescription": "When a sentence gives an exact start time, に follows the clock expression to locate the event in time.",
+      "correction": "新しい展示は午前十時[で -> に]始まります。"
+    }
+  },
+  {
+    "pairId": "E010",
+    "language": "ZH",
+    "edgeCaseType": "compound_edit_same",
+    "expected": "merge",
+    "rationale": "Both edits select 本 for a bound publication. The first also restores 的 to mark the possessor.",
+    "conceptA": {
+      "semanticDescription": "Use 本 as the classifier when counting bound books such as dictionaries.",
+      "correction": "我借了[两张姐姐词典 -> 两本姐姐的词典]，准备周末用。"
+    },
+    "conceptB": {
+      "semanticDescription": "A bound atlas takes the book classifier 本 between the numeral and the noun.",
+      "correction": "书架上有三[条 -> 本]旧地图册。"
+    }
+  },
+  {
+    "pairId": "E011",
+    "language": "KO",
+    "edgeCaseType": "compound_edit_same",
+    "expected": "merge",
+    "rationale": "Both edits mark a destination with 에 after 도착하다. The first also changes the speech level.",
+    "conceptA": {
+      "semanticDescription": "Use 에 on the place reached with 도착하다 because the place is an endpoint.",
+      "correction": "기사님, 저희는 방금 터미널[을 도착했어 -> 에 도착했어요]."
+    },
+    "conceptB": {
+      "semanticDescription": "The arrival place is marked with 에 in a clause headed by 도착하다.",
+      "correction": "새벽에 공항[에서 -> 에] 도착했어요."
+    }
+  },
+  {
+    "pairId": "E012",
+    "language": "AR",
+    "edgeCaseType": "compound_edit_same",
+    "expected": "merge",
+    "rationale": "Both corrections make واسع feminine singular. The apartment sentence also repairs the complement of بالقرب.",
+    "conceptA": {
+      "semanticDescription": "A singular feminine noun takes the feminine form واسعة when it is described as spacious.",
+      "correction": "استأجرنا [شقة واسع بالقرب في -> شقة واسعة بالقرب من] المحطة."
+    },
+    "conceptB": {
+      "semanticDescription": "Use واسعة with a feminine singular noun such as غرفة because attributive adjectives agree in gender.",
+      "correction": "تطلّ غرفة [واسع -> واسعة] على الحديقة."
+    }
+  },
+  {
+    "pairId": "E013",
+    "language": "NL",
+    "edgeCaseType": "compound_edit_same",
+    "expected": "merge",
+    "rationale": "Both corrections choose het for pakket. The first also repairs agreement with ik.",
+    "conceptA": {
+      "semanticDescription": "Use het as the definite article for the singular noun pakket, which has neuter gender.",
+      "correction": "Gisteren [zetten ik de -> zette ik het] pakket bij de achterdeur."
+    },
+    "conceptB": {
+      "semanticDescription": "The definite form of singular pakket is het pakket because the noun belongs to the het class.",
+      "correction": "Kun je [de -> het] pakket bij de buren ophalen?"
+    }
+  },
+  {
+    "pairId": "E014",
+    "language": "SV",
+    "edgeCaseType": "compound_edit_same",
+    "expected": "merge",
+    "rationale": "Both corrections use ett with paraply. The first also changes the verb tense.",
+    "conceptA": {
+      "semanticDescription": "Use the indefinite article ett with singular paraply because the noun is neuter.",
+      "correction": "I går [köper vi en -> köpte vi ett] paraply vid stationen."
+    },
+    "conceptB": {
+      "semanticDescription": "A single unspecified umbrella is ett paraply, with the article that belongs to neuter nouns.",
+      "correction": "Lägg [en -> ett] paraply i bilen innan vi åker."
+    }
+  },
+  {
+    "pairId": "E015",
+    "language": "PL",
+    "edgeCaseType": "compound_edit_same",
+    "expected": "merge",
+    "rationale": "Both corrections give a masculine singular adjective the instrumental ending -ym after comitative z. The first also fixes tense.",
+    "conceptA": {
+      "semanticDescription": "A masculine singular adjective modifying a companion introduced by z takes instrumental agreement, as in nowym.",
+      "correction": "Wczoraj [rozmawiam z nowy -> rozmawiałam z nowym] sąsiadem o remoncie."
+    },
+    "conceptB": {
+      "semanticDescription": "Use starym before przyjacielem in the phrase z przyjacielem because this comitative phrase requires the instrumental.",
+      "correction": "Spotkałam się z [stary -> starym] przyjacielem w parku."
+    }
+  },
+  {
+    "pairId": "E016",
+    "language": "HI",
+    "edgeCaseType": "one_sided_edit_same",
+    "expected": "merge",
+    "rationale": "Both descriptions identify से as the point of departure.",
+    "conceptA": {
+      "semanticDescription": "Use से after a place name to mark where a journey starts.",
+      "correction": "हम सुबह जयपुर[+ से] रवाना हुए।"
+    },
+    "conceptB": {
+      "semanticDescription": "After a departure location such as जयपुर, use से to show where the travelers set out from."
+    }
+  },
+  {
+    "pairId": "E017",
+    "language": "ID",
+    "edgeCaseType": "one_sided_edit_same",
+    "expected": "merge",
+    "rationale": "Both descriptions concern dilarang as a prohibition in instructions to the public.",
+    "conceptA": {
+      "semanticDescription": "Use dilarang on a notice to state that a named activity is forbidden.",
+      "correction": "[Melarang -> Dilarang] memarkir sepeda di depan pintu darurat."
+    },
+    "conceptB": {
+      "semanticDescription": "The construction dilarang followed by an action states an impersonal prohibition on a sign."
+    }
+  },
+  {
+    "pairId": "E018",
+    "language": "EL",
+    "edgeCaseType": "one_sided_edit_same",
+    "expected": "merge",
+    "rationale": "Both descriptions select the accusative article την after σε before a feminine singular place name.",
+    "conceptA": {
+      "semanticDescription": "Use the contracted form στην before a feminine singular destination that takes the article την.",
+      "correction": "Το βράδυ θα πάμε [στο -> στην] πλατεία."
+    },
+    "conceptB": {
+      "semanticDescription": "Use στην in a destination phrase like στην πλατεία because πλατεία is feminine singular."
+    }
+  },
+  {
+    "pairId": "E019",
+    "language": "EN",
+    "edgeCaseType": "one_sided_edit_same",
+    "expected": "merge",
+    "rationale": "Both descriptions teach whether as the introducer of an indirect yes-or-no question after about.",
+    "conceptA": {
+      "semanticDescription": "After the preposition about, introduce an indirect yes-or-no question with whether.",
+      "correction": "We argued about [if -> whether] the gate should stay open."
+    },
+    "conceptB": {
+      "semanticDescription": "Use whether to introduce an embedded question about which of two possibilities holds after about."
+    }
+  },
+  {
+    "pairId": "E020",
+    "language": "TR",
+    "edgeCaseType": "one_sided_edit_same",
+    "expected": "merge",
+    "rationale": "Both descriptions use the ablative as the standard of comparison with daha.",
+    "conceptA": {
+      "semanticDescription": "Use -dan or -den on the noun that supplies the comparison standard for daha.",
+      "correction": "Bu koridor mutfak[ta -> tan] daha dar."
+    },
+    "conceptB": {
+      "semanticDescription": "The standard of comparison takes -dan or -den in a construction with daha and an adjective."
+    }
+  },
+  {
+    "pairId": "E021",
+    "language": "ES",
+    "edgeCaseType": "one_sided_edit_same",
+    "expected": "merge",
+    "rationale": "Both descriptions select the subjunctive in a finite clause expressing the desired action of a different subject after querer.",
+    "conceptA": {
+      "semanticDescription": "After quiero que, use the subjunctive for the action you want somebody else to take.",
+      "correction": "Quiero que me [avisas -> avises] cuando cierre la tienda."
+    },
+    "conceptB": {
+      "semanticDescription": "Use the subjunctive after querer que when the person expected to act is different from the person who wants it."
+    }
+  },
+  {
+    "pairId": "E022",
+    "language": "DE",
+    "edgeCaseType": "one_sided_edit_same",
+    "expected": "merge",
+    "rationale": "Both descriptions select als for a one-time situation in the past.",
+    "conceptA": {
+      "semanticDescription": "Use als to introduce a temporal clause locating a single episode in the past.",
+      "correction": "[Wenn -> Als] der Aufzug gestern stehen blieb, rief ich den Hausmeister an."
+    },
+    "conceptB": {
+      "semanticDescription": "Use als for a temporal clause about a unique past episode such as yesterday’s incident."
+    }
+  },
+  {
+    "pairId": "E023",
+    "language": "FR",
+    "edgeCaseType": "one_sided_edit_same",
+    "expected": "merge",
+    "rationale": "Both descriptions use en to refer back to a quantity whose noun is understood.",
+    "conceptA": {
+      "semanticDescription": "Use en to stand for the noun in a quantity phrase when the quantity itself is retained.",
+      "correction": "Des piles de rechange, j’[y -> en] ai gardé deux."
+    },
+    "conceptB": {
+      "semanticDescription": "Use en when counting items whose noun is understood, as in en garder deux."
+    }
+  },
+  {
+    "pairId": "E024",
+    "language": "IT",
+    "edgeCaseType": "one_sided_edit_same",
+    "expected": "merge",
+    "rationale": "Both descriptions use ne to refer back to a quantity whose noun is understood.",
+    "conceptA": {
+      "semanticDescription": "Use ne to refer back to an understood noun when the number of items remains stated in the clause."
+    },
+    "conceptB": {
+      "semanticDescription": "In a phrase like ne ho comprate tre, the partitive clitic ne supplies the previously named set of items.",
+      "correction": "Di queste lampadine, [le -> ne] ho comprate tre."
+    }
+  },
+  {
+    "pairId": "E025",
+    "language": "PT",
+    "edgeCaseType": "one_sided_edit_same",
+    "expected": "merge",
+    "rationale": "Both descriptions mark the starting point of an ongoing state with desde.",
+    "conceptA": {
+      "semanticDescription": "Use desde to name the past date at which a state that still holds began."
+    },
+    "conceptB": {
+      "semanticDescription": "Use desde before the year from which an ongoing situation is measured.",
+      "correction": "A loja funciona neste endereço [por -> desde] 2018."
+    }
+  },
+  {
+    "pairId": "E026",
+    "language": "RU",
+    "edgeCaseType": "one_sided_edit_same",
+    "expected": "merge",
+    "rationale": "Both descriptions govern the genitive with без.",
+    "conceptA": {
+      "semanticDescription": "Use the genitive on the noun that names what is absent after без."
+    },
+    "conceptB": {
+      "semanticDescription": "After без, use сахара as the genitive singular of сахар.",
+      "correction": "Ребёнок пил чай без [сахар -> сахара]."
+    }
+  },
+  {
+    "pairId": "E027",
+    "language": "JA",
+    "edgeCaseType": "one_sided_edit_same",
+    "expected": "merge",
+    "rationale": "Both descriptions use the quotation particle と to mark the thought reported with 思う.",
+    "conceptA": {
+      "semanticDescription": "Use と to mark the content of a thought reported with 思う."
+    },
+    "conceptB": {
+      "semanticDescription": "The particle と follows the proposition that someone thinks in a sentence with 思う.",
+      "correction": "この道は夜になると暗い[+と]思います。"
+    }
+  },
+  {
+    "pairId": "E028",
+    "language": "ZH",
+    "edgeCaseType": "one_sided_edit_same",
+    "expected": "merge",
+    "rationale": "Both descriptions teach 离 for distance measured from a landmark.",
+    "conceptA": {
+      "semanticDescription": "Use 离 to introduce the landmark from which a distance is measured."
+    },
+    "conceptB": {
+      "semanticDescription": "To state how far one place is from another, put 离 before the reference location.",
+      "correction": "新图书馆[在 -> 离]地铁站不到五百米。"
+    }
+  },
+  {
+    "pairId": "E029",
+    "language": "KO",
+    "edgeCaseType": "one_sided_edit_same",
+    "expected": "merge",
+    "rationale": "Both descriptions mark the recipient of a gift with 에게.",
+    "conceptA": {
+      "semanticDescription": "When a gift is given, 에게 can mark the person who receives it."
+    },
+    "conceptB": {
+      "semanticDescription": "Use 에게 with the person who receives the object of 주다.",
+      "correction": "민지는 조카[를 -> 에게] 새 장갑을 줬어요."
+    }
+  },
+  {
+    "pairId": "E030",
+    "language": "AR",
+    "edgeCaseType": "one_sided_edit_same",
+    "expected": "merge",
+    "rationale": "Both descriptions choose اللتان for a feminine dual subject antecedent.",
+    "conceptA": {
+      "semanticDescription": "Use اللتان to introduce a relative clause referring to a feminine dual antecedent in the nominative."
+    },
+    "conceptB": {
+      "semanticDescription": "The nominative relative pronoun اللتان agrees with a feminine dual subject such as الطالبتان.",
+      "correction": "وصلت الطالبتان [التي -> اللتان] فازتا في المسابقة."
+    }
+  },
+  {
+    "pairId": "E031",
+    "language": "EN",
+    "edgeCaseType": "lexical_vs_complement_same",
+    "expected": "merge",
+    "rationale": "Both edits supply to after object. The descriptions approach the same complement through meaning and grammar.",
+    "conceptA": {
+      "semanticDescription": "Object to expresses opposition to a proposal, action, or arrangement.",
+      "correction": "The tenants objected [against -> to] the new key deposit."
+    },
+    "conceptB": {
+      "semanticDescription": "The verb object takes to before the proposal or action that someone opposes.",
+      "correction": "Several nurses objected [+to ]working two overnight shifts in a row."
+    }
+  },
+  {
+    "pairId": "E032",
+    "language": "DE",
+    "edgeCaseType": "lexical_vs_complement_same",
+    "expected": "merge",
+    "rationale": "Both corrections give sich sehnen its nach complement.",
+    "conceptA": {
+      "semanticDescription": "Sich nach etwas sehnen means to feel a strong longing for something absent or out of reach.",
+      "correction": "Nach dem Umzug sehnte sich Noa [für -> nach] dem Lärm der Altstadt."
+    },
+    "conceptB": {
+      "semanticDescription": "Sich sehnen introduces what someone longs for with nach and a dative noun phrase.",
+      "correction": "Im Winter sehne ich mich [über -> nach] langen Abenden auf dem Balkon."
+    }
+  },
+  {
+    "pairId": "E033",
+    "language": "FR",
+    "edgeCaseType": "lexical_vs_complement_same",
+    "expected": "merge",
+    "rationale": "Both corrections introduce something valued with à after tenir.",
+    "conceptA": {
+      "semanticDescription": "Tenir à quelque chose expresses personal attachment to something valued.",
+      "correction": "Mon oncle tient [de -> à] sa vieille montre."
+    },
+    "conceptB": {
+      "semanticDescription": "When tenir expresses attachment, introduce the thing valued with à.",
+      "correction": "Elle tient [+à ]cette photo de classe."
+    }
+  },
+  {
+    "pairId": "E034",
+    "language": "ES",
+    "edgeCaseType": "lexical_vs_complement_same",
+    "expected": "merge",
+    "rationale": "Both corrections introduce what is lacking with de after carecer.",
+    "conceptA": {
+      "semanticDescription": "Carecer de describes being without something one needs or might expect to have.",
+      "correction": "El refugio carece [+de ]agua potable."
+    },
+    "conceptB": {
+      "semanticDescription": "The verb carecer takes de before the noun phrase that identifies what is lacking.",
+      "correction": "La sala carece [con -> de] ventanas."
+    }
+  },
+  {
+    "pairId": "E035",
+    "language": "TR",
+    "edgeCaseType": "lexical_vs_complement_same",
+    "expected": "merge",
+    "rationale": "Both corrections use an ablative verbal noun as the complement of çekinmek.",
+    "conceptA": {
+      "semanticDescription": "Bir şey yapmaktan çekinmek means to hesitate to do something out of apprehension.",
+      "correction": "Derya ücretini sormak[ta -> tan] çekindi."
+    },
+    "conceptB": {
+      "semanticDescription": "When the feared action is the complement of çekinmek, put its verbal noun in the ablative with -tan or -ten, as in konuşmaktan.",
+      "correction": "Yusuf kalabalığın önünde konuşmak[+tan] çekiniyor."
+    }
+  },
+  {
+    "pairId": "E036",
+    "language": "RU",
+    "edgeCaseType": "lexical_vs_complement_same",
+    "expected": "merge",
+    "rationale": "Both corrections put the object of дорожить in the instrumental.",
+    "conceptA": {
+      "semanticDescription": "Дорожить кем-либо or чем-либо means to value someone or something and care about keeping that connection.",
+      "correction": "Мы дорожим [эти воспоминания -> этими воспоминаниями]."
+    },
+    "conceptB": {
+      "semanticDescription": "The verb дорожить requires the instrumental for the person or thing held dear.",
+      "correction": "Она дорожит [нашу дружбу -> нашей дружбой]."
+    }
+  },
+  {
+    "pairId": "E037",
+    "language": "JA",
+    "edgeCaseType": "lexical_vs_complement_same",
+    "expected": "merge",
+    "rationale": "Both corrections make に mark what the subject is becoming accustomed to.",
+    "conceptA": {
+      "semanticDescription": "〜に慣れる means to get used to something that initially feels unfamiliar.",
+      "correction": "やっと夜勤[を -> に]慣れてきました。"
+    },
+    "conceptB": {
+      "semanticDescription": "With 慣れる, use に to mark the experience or surroundings to which someone adapts.",
+      "correction": "引っ越して一週間で、電車の音[で -> に]慣れました。"
+    }
+  },
+  {
+    "pairId": "E038",
+    "language": "ZH",
+    "edgeCaseType": "lexical_vs_complement_same",
+    "expected": "merge",
+    "rationale": "Both corrections introduce the allergen with 对 in the same construction.",
+    "conceptA": {
+      "semanticDescription": "对……过敏 means to have an allergic reaction to the named substance.",
+      "correction": "我[给 -> 对]猫毛过敏，不能在这儿过夜。"
+    },
+    "conceptB": {
+      "semanticDescription": "In a clause headed by 过敏, introduce the allergen with 对 before the allergen noun phrase.",
+      "correction": "她[+对]青霉素过敏，病历上有记录。"
+    }
+  },
+  {
+    "pairId": "E039",
+    "language": "KO",
+    "edgeCaseType": "lexical_vs_complement_same",
+    "expected": "merge",
+    "rationale": "Both corrections use 에 on the resource depended on with 의존하다.",
+    "conceptA": {
+      "semanticDescription": "〜에 의존하다 means to rely on something for support or to keep functioning.",
+      "correction": "이 마을은 빗물[을 -> 에] 의존해요."
+    },
+    "conceptB": {
+      "semanticDescription": "The predicate 의존하다 takes an 에-marked complement for the resource or support relied upon.",
+      "correction": "병원은 비상 발전기[로 -> 에] 의존하고 있어요."
+    }
+  },
+  {
+    "pairId": "E040",
+    "language": "IT",
+    "edgeCaseType": "lexical_vs_complement_same",
+    "expected": "merge",
+    "rationale": "Both corrections supply a for what is given up with rinunciare.",
+    "conceptA": {
+      "semanticDescription": "Rinunciare a means to give up a claim, opportunity, or option one otherwise had.",
+      "correction": "Abbiamo rinunciato [+a ]quel rimborso."
+    },
+    "conceptB": {
+      "semanticDescription": "The verb rinunciare requires a before the option or benefit that someone gives up.",
+      "correction": "Lucia ha rinunciato [di -> a] un incarico all’estero."
+    }
+  },
+  {
+    "pairId": "E041",
+    "language": "JA",
+    "edgeCaseType": "lexical_paraphrase_same",
+    "expected": "merge",
+    "rationale": "Both glosses describe the same physical speed sense of 速い.",
+    "conceptA": {
+      "semanticDescription": "速い describes something that moves at high speed."
+    },
+    "conceptB": {
+      "semanticDescription": "Use 速い when a moving thing covers a lot of ground in little time, as a fast train does."
+    }
+  },
+  {
+    "pairId": "E042",
+    "language": "AR",
+    "edgeCaseType": "lexical_paraphrase_same",
+    "expected": "merge",
+    "rationale": "Both glosses give the ordinary calendar meaning of غدًا.",
+    "conceptA": {
+      "semanticDescription": "غدًا means on the day after today."
+    },
+    "conceptB": {
+      "semanticDescription": "Use غدًا to schedule something for tomorrow."
+    }
+  },
+  {
+    "pairId": "E043",
+    "language": "HI",
+    "edgeCaseType": "lexical_paraphrase_same",
+    "expected": "merge",
+    "rationale": "Both glosses describe emotional sadness expressed by उदास.",
+    "conceptA": {
+      "semanticDescription": "उदास describes a person who is sad or downhearted."
+    },
+    "conceptB": {
+      "semanticDescription": "Use उदास for someone who is feeling low in spirits."
+    }
+  },
+  {
+    "pairId": "E044",
+    "language": "KO",
+    "edgeCaseType": "lexical_paraphrase_same",
+    "expected": "merge",
+    "rationale": "Both glosses describe a site that is convenient or well connected for public transport.",
+    "conceptA": {
+      "semanticDescription": "교통이 편리하다 describes a place that is easy to reach because transport links are good."
+    },
+    "conceptB": {
+      "semanticDescription": "Use 교통이 편리하다 when traveling to and from a location is straightforward thanks to the available transport."
+    }
+  },
+  {
+    "pairId": "E045",
+    "language": "RU",
+    "edgeCaseType": "lexical_paraphrase_same",
+    "expected": "merge",
+    "rationale": "Both glosses describe the same approximate quantity use of примерно.",
+    "conceptA": {
+      "semanticDescription": "Примерно placed before a number signals that the figure is approximate."
+    },
+    "conceptB": {
+      "semanticDescription": "Use примерно to give a rough estimate such as about twenty minutes."
+    }
+  },
+  {
+    "pairId": "E046",
+    "language": "ZH",
+    "edgeCaseType": "lexical_paraphrase_same",
+    "expected": "merge",
+    "rationale": "Both glosses give the last-minute preparation sense of 临时抱佛脚.",
+    "conceptA": {
+      "semanticDescription": "临时抱佛脚 means to scramble to prepare only when a deadline or test is close."
+    },
+    "conceptB": {
+      "semanticDescription": "Use 临时抱佛脚 for leaving the work until the last minute and then rushing to catch up."
+    }
+  },
+  {
+    "pairId": "E047",
+    "language": "EL",
+    "edgeCaseType": "lexical_paraphrase_same",
+    "expected": "merge",
+    "rationale": "Both glosses describe regret after a choice with μετανιώνω.",
+    "conceptA": {
+      "semanticDescription": "Μετανιώνω means to regret a choice one has already made."
+    },
+    "conceptB": {
+      "semanticDescription": "Use μετανιώνω when looking back on a decision and wishing one had chosen differently."
+    }
+  },
+  {
+    "pairId": "E048",
+    "language": "TR",
+    "edgeCaseType": "lexical_paraphrase_same",
+    "expected": "merge",
+    "rationale": "Both glosses refer to physical size for iri.",
+    "conceptA": {
+      "semanticDescription": "İri describes a person, animal, or object that is large or bulky for its kind."
+    },
+    "conceptB": {
+      "semanticDescription": "Use iri when a specimen is sizable for its kind, as with a large olive."
+    }
+  },
+  {
+    "pairId": "E049",
+    "language": "DE",
+    "edgeCaseType": "lexical_paraphrase_same",
+    "expected": "merge",
+    "rationale": "Both glosses describe the use of platzen for an arrangement that falls through.",
+    "conceptA": {
+      "semanticDescription": "Platzen describes a plan falling through, as when an arranged deal fails to go ahead."
+    },
+    "conceptB": {
+      "semanticDescription": "Use platzen when a planned event or agreement collapses before it can happen."
+    }
+  },
+  {
+    "pairId": "E050",
+    "language": "FR",
+    "edgeCaseType": "lexical_paraphrase_same",
+    "expected": "merge",
+    "rationale": "Both glosses describe disclosure of a secret with vendre la mèche.",
+    "conceptA": {
+      "semanticDescription": "Vendre la mèche means to let a secret out."
+    },
+    "conceptB": {
+      "semanticDescription": "Use vendre la mèche for giving away information that was meant to stay confidential."
+    }
+  },
+  {
+    "pairId": "E051",
+    "language": "HI",
+    "edgeCaseType": "general_vs_specific_same",
+    "expected": "merge",
+    "rationale": "Both edits mark a future endpoint with तक.",
+    "conceptA": {
+      "semanticDescription": "Choose the postposition that makes a time expression the endpoint of a continuing activity.",
+      "correction": "दुकान सोमवार [से -> तक] बंद रहेगी और मंगलवार को खुलेगी।"
+    },
+    "conceptB": {
+      "semanticDescription": "Use तक after a day that marks how long a state will last.",
+      "correction": "मैं शुक्रवार [पर -> तक] घर से काम करूँगी।"
+    }
+  },
+  {
+    "pairId": "E052",
+    "language": "ID",
+    "edgeCaseType": "general_vs_specific_same",
+    "expected": "merge",
+    "rationale": "Both edits mark the latest permitted time with paling lambat.",
+    "conceptA": {
+      "semanticDescription": "An instruction that sets a deadline needs a limit expression before the stated time.",
+      "correction": "Agar tidak terlambat, kirim formulirnya [paling cepat -> paling lambat] hari Kamis pukul empat sore."
+    },
+    "conceptB": {
+      "semanticDescription": "Paling lambat means no later than and introduces the latest acceptable completion time.",
+      "correction": "Ambil kartu peserta [paling cepat -> paling lambat] pukul sembilan pagi agar sempat masuk sebelum ujian dimulai."
+    }
+  },
+  {
+    "pairId": "E053",
+    "language": "NL",
+    "edgeCaseType": "general_vs_specific_same",
+    "expected": "merge",
+    "rationale": "Both edits select the subordinate conjunction omdat for a reason clause with subordinate order.",
+    "conceptA": {
+      "semanticDescription": "Use a subordinating causal conjunction when the reason clause keeps its finite verb at the end.",
+      "correction": "We bleven binnen [want -> omdat] de wind steeds harder waaide."
+    },
+    "conceptB": {
+      "semanticDescription": "Use omdat to introduce the subordinate clause that gives the reason for the main action.",
+      "correction": "Ik nam een andere route [want -> omdat] de tunnel dicht was."
+    }
+  },
+  {
+    "pairId": "E054",
+    "language": "SV",
+    "edgeCaseType": "general_vs_specific_same",
+    "expected": "merge",
+    "rationale": "Both edits use the infinitive marker after utan to introduce an action that did not accompany the main action.",
+    "conceptA": {
+      "semanticDescription": "Use the infinitive marker when this construction presents an action that was omitted while carrying out the main action.",
+      "correction": "Hon gick utan [och -> att] säga adjö."
+    },
+    "conceptB": {
+      "semanticDescription": "Utan att introduces an infinitival clause that states what someone did not do in the course of another action.",
+      "correction": "Vi bytte lås utan [+att ]informera styrelsen."
+    }
+  },
+  {
+    "pairId": "E055",
+    "language": "PL",
+    "edgeCaseType": "general_vs_specific_same",
+    "expected": "merge",
+    "rationale": "Both edits use the genitive on a direct object under negation.",
+    "conceptA": {
+      "semanticDescription": "A direct object that would take the accusative in the affirmative typically takes the genitive when its governing verb is negated.",
+      "correction": "Nie znalazłam [niebieską teczkę -> niebieskiej teczki] w szafie."
+    },
+    "conceptB": {
+      "semanticDescription": "In nie przeczytałem, negation changes the case of the object from accusative to genitive, as in tej instrukcji.",
+      "correction": "Nie przeczytałem [tę instrukcję -> tej instrukcji] do końca."
+    }
+  },
+  {
+    "pairId": "E056",
+    "language": "AR",
+    "edgeCaseType": "general_vs_specific_same",
+    "expected": "merge",
+    "rationale": "Both edits complete a demonstrative noun phrase with the definite article on the common noun.",
+    "conceptA": {
+      "semanticDescription": "A common noun used directly with a demonstrative in a phrase identifying a specific referent takes the definite article.",
+      "correction": "أصلحنا هذا [+ال]باب قبل الشتاء."
+    },
+    "conceptB": {
+      "semanticDescription": "Use الـ on the noun immediately following هذه when the demonstrative and noun name one definite item.",
+      "correction": "وضعتُ هذه [+ال]رسالة في الدرج."
+    }
+  },
+  {
+    "pairId": "E057",
+    "language": "EL",
+    "edgeCaseType": "general_vs_specific_same",
+    "expected": "merge",
+    "rationale": "Both edits choose στον as the contracted form for a masculine singular addressee.",
+    "conceptA": {
+      "semanticDescription": "The noun phrase for the addressee of a message takes σε and an article that agrees with the noun in gender and number.",
+      "correction": "Έστειλα το μήνυμα [στην -> στον] γιατρό μου, τον κύριο Λάμπρου."
+    },
+    "conceptB": {
+      "semanticDescription": "Use στον, the contraction of σε and τον, for a definite masculine singular recipient of a written message.",
+      "correction": "Έγραψα [στο -> στον] θείο μου για την καθυστέρηση."
+    }
+  },
+  {
+    "pairId": "E058",
+    "language": "EN",
+    "edgeCaseType": "general_vs_specific_same",
+    "expected": "merge",
+    "rationale": "Both edits remove an article from the by phrase for a means of transport.",
+    "conceptA": {
+      "semanticDescription": "Use the bare transport noun in this construction when it identifies the means of travel.",
+      "correction": "We went to the island by [-the ]ferry."
+    },
+    "conceptB": {
+      "semanticDescription": "After by, use train without an article when naming the means of transport.",
+      "correction": "Most of the crew got here by [-a ]train."
+    }
+  },
+  {
+    "pairId": "E059",
+    "language": "ES",
+    "edgeCaseType": "general_vs_specific_same",
+    "expected": "merge",
+    "rationale": "Both edits select a before a definite human direct object.",
+    "conceptA": {
+      "semanticDescription": "A definite direct object referring to an identified person requires a personal object marker.",
+      "correction": "El portero reconoció [+a ]la médica de guardia."
+    },
+    "conceptB": {
+      "semanticDescription": "Use personal a before an identified human direct object, such as a named family member with a possessive determiner.",
+      "correction": "La vecina vio [+a ]mi hermano menor desde el balcón."
+    }
+  },
+  {
+    "pairId": "E060",
+    "language": "FR",
+    "edgeCaseType": "general_vs_specific_same",
+    "expected": "merge",
+    "rationale": "Both edits mark an ongoing situation whose starting point is still relevant with depuis.",
+    "conceptA": {
+      "semanticDescription": "For a state that began at a stated time and still holds, use the preposition that links the beginning to the present.",
+      "correction": "L’atelier est fermé [pendant -> depuis] mardi."
+    },
+    "conceptB": {
+      "semanticDescription": "Use depuis before a day that marks the start of a situation continuing now.",
+      "correction": "Je travaille de chez moi [dès -> depuis] lundi."
+    }
+  },
+  {
+    "pairId": "E061",
+    "language": "EN",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "expected": "distinct",
+    "rationale": "The shared span independently changes verb tense and supplies an indefinite article.",
+    "conceptA": {
+      "semanticDescription": "Use the simple past wrote for a completed act of writing yesterday.",
+      "correction": "Yesterday the interns [write report -> wrote a report] for the new supervisor."
+    },
+    "conceptB": {
+      "semanticDescription": "Use a before the singular count noun report when introducing an unspecified report.",
+      "correction": "Yesterday the interns [write report -> wrote a report] for the new supervisor."
+    }
+  },
+  {
+    "pairId": "E062",
+    "language": "TR",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "expected": "distinct",
+    "rationale": "The shared span independently marks a specific direct object and moves the verb into the completed past.",
+    "conceptA": {
+      "semanticDescription": "Add the accusative ending -(y)ı to anahtar when the direct object is the specific key the listener was looking for.",
+      "correction": "Dün aradığın [anahtar buluyorum -> anahtarı buldum]."
+    },
+    "conceptB": {
+      "semanticDescription": "Use the definite past ending -du in buldum for the completed discovery of the key yesterday.",
+      "correction": "Dün aradığın [anahtar buluyorum -> anahtarı buldum]."
+    }
+  },
+  {
+    "pairId": "E063",
+    "language": "ES",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "expected": "distinct",
+    "rationale": "The shared edit repairs finite verb number and article gender in different words.",
+    "conceptA": {
+      "semanticDescription": "The plural subject mis primas requires the third-person plural verb form compraron.",
+      "correction": "Ayer mis primas [compró unos -> compraron unas] entradas para el concierto."
+    },
+    "conceptB": {
+      "semanticDescription": "Use unas with entradas because the indefinite article agrees with the feminine plural noun.",
+      "correction": "Ayer mis primas [compró unos -> compraron unas] entradas para el concierto."
+    }
+  },
+  {
+    "pairId": "E064",
+    "language": "DE",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "expected": "distinct",
+    "rationale": "The shared span changes tense and marks the recipient with dative case.",
+    "conceptA": {
+      "semanticDescription": "In a past narrative anchored by gestern, use the preterite erklärte for the act of explaining.",
+      "correction": "Gestern [erklärt der Elektriker den -> erklärte der Elektriker dem] Lehrling den Schaltplan."
+    },
+    "conceptB": {
+      "semanticDescription": "Use dem with masculine singular Lehrling because the recipient of erklären is dative.",
+      "correction": "Gestern [erklärt der Elektriker den -> erklärte der Elektriker dem] Lehrling den Schaltplan."
+    }
+  },
+  {
+    "pairId": "E065",
+    "language": "FR",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "expected": "distinct",
+    "rationale": "The shared span changes the tense of the visit and the gender of the indefinite article.",
+    "conceptA": {
+      "semanticDescription": "Use the passé composé avons visité for a completed visit on a specific past day.",
+      "correction": "Hier, [nous visitons un -> nous avons visité une] ancienne carrière."
+    },
+    "conceptB": {
+      "semanticDescription": "Use une before ancienne carrière because carrière is a feminine singular noun.",
+      "correction": "Hier, [nous visitons un -> nous avons visité une] ancienne carrière."
+    }
+  },
+  {
+    "pairId": "E066",
+    "language": "IT",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "expected": "distinct",
+    "rationale": "The shared span puts the clitic in a licensed position and separately fixes the article.",
+    "conceptA": {
+      "semanticDescription": "With the modal volere, the unstressed recipient pronoun mi can precede the finite modal in mi vuole mostrare.",
+      "correction": "Maria [vuole mi mostrare un -> mi vuole mostrare una] scorciatoia."
+    },
+    "conceptB": {
+      "semanticDescription": "Use una before scorciatoia because the noun is feminine singular.",
+      "correction": "Maria [vuole mi mostrare un -> mi vuole mostrare una] scorciatoia."
+    }
+  },
+  {
+    "pairId": "E067",
+    "language": "PT",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "expected": "distinct",
+    "rationale": "The shared span changes how the recipient is expressed and independently repairs gender agreement.",
+    "conceptA": {
+      "semanticDescription": "Use the unstressed object pronoun me for a first-person recipient expressed without a preposition with entregar.",
+      "correction": "A diretora [entregou eu os -> me entregou as] chaves do almoxarifado."
+    },
+    "conceptB": {
+      "semanticDescription": "Use as to mark a definite plural set of chaves because chave is feminine.",
+      "correction": "A diretora [entregou eu os -> me entregou as] chaves do almoxarifado."
+    }
+  },
+  {
+    "pairId": "E068",
+    "language": "RU",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "expected": "distinct",
+    "rationale": "The shared span locates the purchase in the past and separately makes the adjective agree with the purchased item.",
+    "conceptA": {
+      "semanticDescription": "Use the past form купила when a female speaker reports a purchase completed yesterday.",
+      "correction": "Вчера я [куплю свежий -> купила свежую] булочку к чаю."
+    },
+    "conceptB": {
+      "semanticDescription": "Use свежую with булочку because an adjective modifying this feminine singular direct object must be accusative.",
+      "correction": "Вчера я [куплю свежий -> купила свежую] булочку к чаю."
+    }
+  },
+  {
+    "pairId": "E069",
+    "language": "JA",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "expected": "distinct",
+    "rationale": "The shared span marks the audience and separately changes the speech level of the predicate.",
+    "conceptA": {
+      "semanticDescription": "Use に to mark the person or group receiving an explanation with 説明する.",
+      "correction": "先生、成績の付け方は私が保護者[を説明する -> に説明します]。"
+    },
+    "conceptB": {
+      "semanticDescription": "Use the polite ending ます in 説明します when the explanation is being discussed in polite speech with a teacher.",
+      "correction": "先生、成績の付け方は私が保護者[を説明する -> に説明します]。"
+    }
+  },
+  {
+    "pairId": "E070",
+    "language": "ZH",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "expected": "distinct",
+    "rationale": "The shared span independently fixes the lender marker and the classifier for the dictionaries.",
+    "conceptA": {
+      "semanticDescription": "Use 向 to introduce the lender in the construction 向某人借东西.",
+      "correction": "昨天我[对老师借了两张 -> 向老师借了两本]词典。"
+    },
+    "conceptB": {
+      "semanticDescription": "Use 本 after 两 to count bound dictionaries.",
+      "correction": "昨天我[对老师借了两张 -> 向老师借了两本]词典。"
+    }
+  },
+  {
+    "pairId": "E071",
+    "language": "KO",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "expected": "distinct",
+    "rationale": "The shared span changes the direction marker and separately makes the sentence politely addressed.",
+    "conceptA": {
+      "semanticDescription": "Use 로 after 교실 to indicate the direction in which someone enters with 들어오다.",
+      "correction": "선생님, 복도에 있던 학생들이 방금 교실[에서 들어왔어 -> 로 들어왔어요]."
+    },
+    "conceptB": {
+      "semanticDescription": "Use the 해요체 polite ending in 들어왔어요 when addressing a teacher.",
+      "correction": "선생님, 복도에 있던 학생들이 방금 교실[에서 들어왔어 -> 로 들어왔어요]."
+    }
+  },
+  {
+    "pairId": "E072",
+    "language": "AR",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "expected": "distinct",
+    "rationale": "The shared span corrects the complement of مرّ and the gender of the adjective modifying المدرسة.",
+    "conceptA": {
+      "semanticDescription": "Use بـ after مرّ to introduce the landmark someone passes on the way to another place.",
+      "correction": "مررتُ [إلى المدرسة الجديد -> بالمدرسة الجديدة] في طريقي إلى العمل."
+    },
+    "conceptB": {
+      "semanticDescription": "Use الجديدة with المدرسة because a singular feminine noun takes a matching feminine adjective.",
+      "correction": "مررتُ [إلى المدرسة الجديد -> بالمدرسة الجديدة] في طريقي إلى العمل."
+    }
+  },
+  {
+    "pairId": "E073",
+    "language": "NL",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "expected": "distinct",
+    "rationale": "The shared span independently repairs first-person verb agreement and selects the definite article.",
+    "conceptA": {
+      "semanticDescription": "In a present-tense clause with ik as the subject, use the singular stem stuur, including after an initial time expression.",
+      "correction": "Morgen [sturen ik de -> stuur ik het] formulier terug."
+    },
+    "conceptB": {
+      "semanticDescription": "Use het before singular formulier because it is a neuter noun.",
+      "correction": "Morgen [sturen ik de -> stuur ik het] formulier terug."
+    }
+  },
+  {
+    "pairId": "E074",
+    "language": "PL",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "expected": "distinct",
+    "rationale": "The shared span changes the tense of travel and independently fixes masculine adjective agreement.",
+    "conceptA": {
+      "semanticDescription": "Use jechałam for an ongoing trip in the past when the speaker is female.",
+      "correction": "Wczoraj [jadę z młodszą -> jechałam z młodszym] bratem na działkę."
+    },
+    "conceptB": {
+      "semanticDescription": "Use młodszym with bratem because the masculine singular adjective agrees with a noun in the instrumental after comitative z.",
+      "correction": "Wczoraj [jadę z młodszą -> jechałam z młodszym] bratem na działkę."
+    }
+  },
+  {
+    "pairId": "E075",
+    "language": "HI",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "expected": "distinct",
+    "rationale": "The shared span adds the perfective subject marker and separately changes the object modifier to feminine.",
+    "conceptA": {
+      "semanticDescription": "Use ने on the agent of the perfective transitive wrapping action.",
+      "correction": "कल [रीमा पुराने किताब को -> रीमा ने पुरानी किताब को] कागज़ में लपेटा।"
+    },
+    "conceptB": {
+      "semanticDescription": "Use पुरानी with किताब because किताब is a feminine noun.",
+      "correction": "कल [रीमा पुराने किताब को -> रीमा ने पुरानी किताब को] कागज़ में लपेटा।"
+    }
+  },
+  {
+    "pairId": "E076",
+    "language": "ES",
+    "edgeCaseType": "one_sided_edit_distinct",
+    "expected": "distinct",
+    "rationale": "The edit expresses an intended recipient with para. The paired lesson licenses por as an exchange relation.",
+    "conceptA": {
+      "semanticDescription": "Use para to identify who is meant to receive something.",
+      "correction": "Guardé el último trozo [por -> para] mi abuelo."
+    },
+    "conceptB": {
+      "semanticDescription": "Use por to introduce the price or other consideration given in an exchange."
+    }
+  },
+  {
+    "pairId": "E077",
+    "language": "DE",
+    "edgeCaseType": "one_sided_edit_distinct",
+    "expected": "distinct",
+    "rationale": "The edit asks for knowledge of a fact. The paired lesson covers familiarity with an entity.",
+    "conceptA": {
+      "semanticDescription": "Use wissen for knowing a fact expressed as an indirect question.",
+      "correction": "[Kennst -> Weißt] du, wann die Fähre ablegt?"
+    },
+    "conceptB": {
+      "semanticDescription": "Use kennen for being familiar with an entity such as a person, a place, or a book."
+    }
+  },
+  {
+    "pairId": "E078",
+    "language": "FR",
+    "edgeCaseType": "one_sided_edit_distinct",
+    "expected": "distinct",
+    "rationale": "The edit selects a learned ability. The paired lesson selects familiarity with a place or person.",
+    "conceptA": {
+      "semanticDescription": "Use savoir before an infinitive to express knowing how to perform an activity.",
+      "correction": "Nora [connaît -> sait] réparer les volets roulants."
+    },
+    "conceptB": {
+      "semanticDescription": "Use connaître to express being acquainted with a person or familiar with a place."
+    }
+  },
+  {
+    "pairId": "E079",
+    "language": "JA",
+    "edgeCaseType": "one_sided_edit_distinct",
+    "expected": "distinct",
+    "rationale": "The edit marks the actor in the answer to a who question. The paired lesson marks a discourse topic.",
+    "conceptA": {
+      "semanticDescription": "Use が to identify the subject when supplying the answer to a question about who performed an action.",
+      "correction": "「誰が鍵を見つけたの？」「妹[は -> が]見つけたよ。」"
+    },
+    "conceptB": {
+      "semanticDescription": "Use は to mark an established topic when the sentence goes on to say something about it."
+    }
+  },
+  {
+    "pairId": "E080",
+    "language": "ZH",
+    "edgeCaseType": "one_sided_edit_distinct",
+    "expected": "distinct",
+    "rationale": "The edit gives acquired proficiency. The paired lesson expresses capacity under current constraints.",
+    "conceptA": {
+      "semanticDescription": "Use 会 for knowing how to perform a skill acquired through learning.",
+      "correction": "她小时候学过，早就[认识 -> 会]打算盘了。"
+    },
+    "conceptB": {
+      "semanticDescription": "Use 能 to say that circumstances or physical capacity make an action possible at the relevant time."
+    }
+  },
+  {
+    "pairId": "E081",
+    "language": "TR",
+    "edgeCaseType": "one_sided_edit_distinct",
+    "expected": "distinct",
+    "rationale": "One lesson describes visual perception and the other directs a person’s gaze.",
+    "conceptA": {
+      "semanticDescription": "Use görmek to describe actually perceiving something with the eyes, regardless of intent."
+    },
+    "conceptB": {
+      "semanticDescription": "Use bakmak with a dative target when asking someone to look in a particular direction or at an object.",
+      "correction": "Lütfen çekim boyunca kameraya [görün -> bakın]."
+    }
+  },
+  {
+    "pairId": "E082",
+    "language": "IT",
+    "edgeCaseType": "one_sided_edit_distinct",
+    "expected": "distinct",
+    "rationale": "The edit gives temporary location using stare as an instruction to remain. The paired lesson uses essere to identify someone.",
+    "conceptA": {
+      "semanticDescription": "Use essere with a noun phrase that identifies a person or says what role they have."
+    },
+    "conceptB": {
+      "semanticDescription": "Use stare in the imperative sta’ to tell somebody to remain in a given place.",
+      "correction": "Per favore, [sii -> sta’] qui finché non torno."
+    }
+  },
+  {
+    "pairId": "E083",
+    "language": "KO",
+    "edgeCaseType": "one_sided_edit_distinct",
+    "expected": "distinct",
+    "rationale": "The edit chooses a negative for inability. The paired lesson uses a neutral negation without that implication.",
+    "conceptA": {
+      "semanticDescription": "Use 안 to negate an action without implying that the subject is unable to perform it."
+    },
+    "conceptB": {
+      "semanticDescription": "Use 못 to say that someone cannot perform an action because an obstacle prevents it.",
+      "correction": "허리를 다쳐서 들고 싶어도 무거운 짐을 [안 -> 못] 들어요."
+    }
+  },
+  {
+    "pairId": "E084",
+    "language": "RU",
+    "edgeCaseType": "one_sided_edit_distinct",
+    "expected": "distinct",
+    "rationale": "The edit asks whether the speaker may lend an item to the listener. The paired lesson covers obtaining temporary use from someone else.",
+    "conceptA": {
+      "semanticDescription": "Use взять взаймы for obtaining something temporarily from a lender."
+    },
+    "conceptB": {
+      "semanticDescription": "Use дать взаймы when the subject is supplying something temporarily to the borrower.",
+      "correction": "Могу [взять -> дать] тебе тысячу рублей взаймы до пятницы."
+    }
+  },
+  {
+    "pairId": "E085",
+    "language": "EL",
+    "edgeCaseType": "one_sided_edit_distinct",
+    "expected": "distinct",
+    "rationale": "One lesson uses ακούω for auditory perception and the other uses ακούγομαι to describe how something comes across.",
+    "conceptA": {
+      "semanticDescription": "Use ακούω when the subject perceives a sound."
+    },
+    "conceptB": {
+      "semanticDescription": "Use ακούγομαι with an adverb such as καθαρά to say how well a sound can be heard.",
+      "correction": "Από τον διάδρομο η φωνή σου [ακούει -> ακούγεται] καθαρά."
+    }
+  },
+  {
+    "pairId": "E086",
+    "language": "EN",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "expected": "distinct",
+    "rationale": "On locates a date in the first sentence and introduces the entity relied upon in the second.",
+    "conceptA": {
+      "semanticDescription": "Use on before the day of the week when specifying the date of an appointment.",
+      "correction": "The follow-up is [at -> on] Thursday."
+    },
+    "conceptB": {
+      "semanticDescription": "Use on to introduce the person or thing depended on with rely.",
+      "correction": "The night crew relies [with -> on] a paper log when the network goes down."
+    }
+  },
+  {
+    "pairId": "E087",
+    "language": "TR",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "expected": "distinct",
+    "rationale": "The same ablative ending marks a departure point and then an emotional cause.",
+    "conceptA": {
+      "semanticDescription": "Use -den on a place that someone physically leaves.",
+      "correction": "Sabah erkenden ev[de -> den] çıktık."
+    },
+    "conceptB": {
+      "semanticDescription": "Use -den to mark an emotional state as the cause of a reaction.",
+      "correction": "Keder[le -> den] sabaha kadar uyuyamadı."
+    }
+  },
+  {
+    "pairId": "E088",
+    "language": "ES",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "expected": "distinct",
+    "rationale": "The same a marks a specific human object and then a scheduled time.",
+    "conceptA": {
+      "semanticDescription": "Use personal a before a direct object referring to a specific person.",
+      "correction": "Saludé [+a ]Lucía al entrar en la panadería."
+    },
+    "conceptB": {
+      "semanticDescription": "Use a before the clock time at which an event is scheduled.",
+      "correction": "El primer turno empieza [en -> a] las seis."
+    }
+  },
+  {
+    "pairId": "E089",
+    "language": "DE",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "expected": "distinct",
+    "rationale": "Mit introduces a companion in the first sentence and an instrument in the second.",
+    "conceptA": {
+      "semanticDescription": "Use mit to introduce someone who takes part in an outing as a companion.",
+      "correction": "Lukas ging [bei -> mit] seiner Tante ins Planetarium."
+    },
+    "conceptB": {
+      "semanticDescription": "Use mit to mark the tool used to perform a manual action.",
+      "correction": "Ich löste die Schraube [aus -> mit] einem kleinen Schraubenzieher."
+    }
+  },
+  {
+    "pairId": "E090",
+    "language": "FR",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "expected": "distinct",
+    "rationale": "En introduces a material in the ring sentence and a calendar month in the registration sentence.",
+    "conceptA": {
+      "semanticDescription": "Use en to name the material an object is made of.",
+      "correction": "Elle porte une bague [à -> en] cuivre."
+    },
+    "conceptB": {
+      "semanticDescription": "Use en before the name of the month when an event takes place.",
+      "correction": "Les inscriptions commencent [à -> en] octobre."
+    }
+  },
+  {
+    "pairId": "E091",
+    "language": "IT",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "expected": "distinct",
+    "rationale": "Da introduces a spatial source in the first sentence and the elapsed duration of an ongoing state in the second.",
+    "conceptA": {
+      "semanticDescription": "Use da before the place a train is coming from.",
+      "correction": "Il treno arriva [di -> da] Torino alle nove."
+    },
+    "conceptB": {
+      "semanticDescription": "Use da plus a duration with a present-tense state to show how long that state has held.",
+      "correction": "Abito qui [per -> da] tre settimane."
+    }
+  },
+  {
+    "pairId": "E092",
+    "language": "PT",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "expected": "distinct",
+    "rationale": "Por introduces the agent of a passive in one edit and the path of movement in the other.",
+    "conceptA": {
+      "semanticDescription": "In a passive clause, use por to introduce the party that performed the action.",
+      "correction": "O mosaico foi restaurado [de -> por] uma equipe local."
+    },
+    "conceptB": {
+      "semanticDescription": "Use por to mark the passage through which a person exits.",
+      "correction": "Atravessamos o pátio e saímos [em -> por] um portão lateral."
+    }
+  },
+  {
+    "pairId": "E093",
+    "language": "RU",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "expected": "distinct",
+    "rationale": "В introduces the destination of a motion and then the day on which another event will occur.",
+    "conceptA": {
+      "semanticDescription": "Use в with the accusative to mark the destination when someone enters a building or institution.",
+      "correction": "Курьер вошёл [на -> в] редакцию через боковую дверь."
+    },
+    "conceptB": {
+      "semanticDescription": "Use в with the accusative form of a weekday to say which day a meeting will take place.",
+      "correction": "Мы встретимся [к -> в] среду после обеда."
+    }
+  },
+  {
+    "pairId": "E094",
+    "language": "JA",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "expected": "distinct",
+    "rationale": "The first で locates an activity and the second marks the means used.",
+    "conceptA": {
+      "semanticDescription": "Use で after the place where an activity such as a meeting takes place.",
+      "correction": "今夜は駅前の喫茶店[に -> で]打ち合わせをします。"
+    },
+    "conceptB": {
+      "semanticDescription": "Use で to introduce the mode of transport used to travel somewhere.",
+      "correction": "雪が降ったので、バス[を -> で]帰りました。"
+    }
+  },
+  {
+    "pairId": "E095",
+    "language": "ZH",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "expected": "distinct",
+    "rationale": "The first 给 marks the recipient of something sent and the second marks the beneficiary of an action.",
+    "conceptA": {
+      "semanticDescription": "Use 给 after 寄 to introduce the person who receives the posted item.",
+      "correction": "我把洗好的照片都寄[向 -> 给]了外婆。"
+    },
+    "conceptB": {
+      "semanticDescription": "Use 给 before the verb to mark the person for whose benefit something is made.",
+      "correction": "她[向 -> 给]弟弟缝了一件外套。"
+    }
+  },
+  {
+    "pairId": "E096",
+    "language": "KO",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "expected": "distinct",
+    "rationale": "The first 에서 marks the scene of an activity and the second marks an origin.",
+    "conceptA": {
+      "semanticDescription": "Use 에서 to mark the location where an activity is performed.",
+      "correction": "주말마다 도서관[에 -> 에서] 시험공부를 해요."
+    },
+    "conceptB": {
+      "semanticDescription": "Use 에서 on the place from which a journey starts, as in 서울에서 부산까지.",
+      "correction": "우리는 서울[에 -> 에서] 부산까지 기차로 갔어요."
+    }
+  },
+  {
+    "pairId": "E097",
+    "language": "AR",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "expected": "distinct",
+    "rationale": "The first بـ marks a physical tool and the second is selected by a verb of belief.",
+    "conceptA": {
+      "semanticDescription": "Use بـ to introduce the instrument used to perform an action.",
+      "correction": "قصصت الورقة [+ب]مقصّ صغير."
+    },
+    "conceptB": {
+      "semanticDescription": "Use بـ after يؤمن to introduce what someone believes in.",
+      "correction": "يؤمن الفريق [+ب]أهمية التدريب المنتظم."
+    }
+  },
+  {
+    "pairId": "E098",
+    "language": "NL",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "expected": "distinct",
+    "rationale": "Op marks the day of an event and the physical surface supporting an object.",
+    "conceptA": {
+      "semanticDescription": "Use op to introduce a weekday when locating an event in time.",
+      "correction": "De zaal is [in -> op] maandag gesloten."
+    },
+    "conceptB": {
+      "semanticDescription": "Use op for the surface on which an object is resting.",
+      "correction": "De reservesleutel ligt [aan -> op] de vensterbank."
+    }
+  },
+  {
+    "pairId": "E099",
+    "language": "HI",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "expected": "distinct",
+    "rationale": "The first से marks the tool used and the second marks the source of a sound.",
+    "conceptA": {
+      "semanticDescription": "Use से after the tool used to perform an action.",
+      "correction": "उसने चाकू [+से ]रस्सी काटी।"
+    },
+    "conceptB": {
+      "semanticDescription": "Use से after the location that a sound comes from.",
+      "correction": "ऊपर के कमरे [में -> से] हँसी की आवाज़ आई।"
+    }
+  },
+  {
+    "pairId": "E100",
+    "language": "EL",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "expected": "distinct",
+    "rationale": "The first με marks a means of travel and the second marks a companion.",
+    "conceptA": {
+      "semanticDescription": "Use με before the mode of transport that someone uses to make a journey.",
+      "correction": "Πήγαμε στην Κόρινθο [σε -> με] το τρένο."
+    },
+    "conceptB": {
+      "semanticDescription": "Use με to introduce the person accompanying someone.",
+      "correction": "Η Ελένη βγήκε για φαγητό [από -> με] την αδελφή της."
+    }
+  },
+  {
+    "pairId": "E101",
+    "language": "EN",
+    "edgeCaseType": "synonym_or_polysemy_distinct",
+    "expected": "distinct",
+    "rationale": "Two nouns can both refer to a pleasant smell, but each lesson teaches a different lexical item with its own typical contexts.",
+    "conceptA": {
+      "semanticDescription": "Aroma denotes a noticeable smell, especially the appealing smell of food or drink."
+    },
+    "conceptB": {
+      "semanticDescription": "Scent denotes a smell that can be detected, as with the fragrance of a flower or perfume."
+    }
+  },
+  {
+    "pairId": "E102",
+    "language": "ES",
+    "edgeCaseType": "synonym_or_polysemy_distinct",
+    "expected": "distinct",
+    "rationale": "The two forms name the same kind of walkway in different regional varieties.",
+    "conceptA": {
+      "semanticDescription": "Acera is the word for the paved pedestrian strip beside a street, including in Spain."
+    },
+    "conceptB": {
+      "semanticDescription": "Vereda commonly means the sidewalk along a street in varieties such as Rioplatense Spanish."
+    }
+  },
+  {
+    "pairId": "E103",
+    "language": "DE",
+    "edgeCaseType": "synonym_or_polysemy_distinct",
+    "expected": "distinct",
+    "rationale": "The two verbs denote the same onset but are separate lexical items with different typical register and form.",
+    "conceptA": {
+      "semanticDescription": "Anfangen means to begin an activity and is a common choice in everyday conversation."
+    },
+    "conceptB": {
+      "semanticDescription": "Beginnen also means to start a process or activity and is common in formal announcements."
+    }
+  },
+  {
+    "pairId": "E104",
+    "language": "FR",
+    "edgeCaseType": "synonym_or_polysemy_distinct",
+    "expected": "distinct",
+    "rationale": "The two verbs overlap in reference to living somewhere and differ in register.",
+    "conceptA": {
+      "semanticDescription": "Habiter means to live in a place as one’s home and is the ordinary conversational choice."
+    },
+    "conceptB": {
+      "semanticDescription": "Résider means to have one’s residence in a place and is frequent in administrative contexts."
+    }
+  },
+  {
+    "pairId": "E105",
+    "language": "ZH",
+    "edgeCaseType": "synonym_or_polysemy_distinct",
+    "expected": "distinct",
+    "rationale": "Both adverbs express immediacy, but the taught lexical forms differ.",
+    "conceptA": {
+      "semanticDescription": "马上 means right away and is a common choice in conversation."
+    },
+    "conceptB": {
+      "semanticDescription": "立刻 means immediately and can emphasize that an action should occur without delay."
+    }
+  },
+  {
+    "pairId": "E106",
+    "language": "JA",
+    "edgeCaseType": "synonym_or_polysemy_distinct",
+    "expected": "distinct",
+    "rationale": "One sense describes sweet taste and the other describes a lack of strictness.",
+    "conceptA": {
+      "semanticDescription": "甘い describes a taste like that of sugar or honey."
+    },
+    "conceptB": {
+      "semanticDescription": "甘い can describe a person as lenient in judgment or discipline."
+    }
+  },
+  {
+    "pairId": "E107",
+    "language": "TR",
+    "edgeCaseType": "synonym_or_polysemy_distinct",
+    "expected": "distinct",
+    "rationale": "One sense describes a path for travel and the other a way of accomplishing a task.",
+    "conceptA": {
+      "semanticDescription": "Yol means a road or route along which travelers move."
+    },
+    "conceptB": {
+      "semanticDescription": "Yol can mean a method or means of achieving a result."
+    }
+  },
+  {
+    "pairId": "E108",
+    "language": "RU",
+    "edgeCaseType": "synonym_or_polysemy_distinct",
+    "expected": "distinct",
+    "rationale": "The building sense extends the idea of a wing projecting outward from a central body.",
+    "conceptA": {
+      "semanticDescription": "Крыло means the wing a bird uses to fly."
+    },
+    "conceptB": {
+      "semanticDescription": "Крыло can name the section of a building extending to one side of its central part."
+    }
+  },
+  {
+    "pairId": "E109",
+    "language": "KO",
+    "edgeCaseType": "synonym_or_polysemy_distinct",
+    "expected": "distinct",
+    "rationale": "The literal body part also stands for the people available to do work.",
+    "conceptA": {
+      "semanticDescription": "손 means the hand, the part of the body used to grasp and manipulate things."
+    },
+    "conceptB": {
+      "semanticDescription": "손 can refer to available help with manual work, as in 손이 모자라다 when there are too few people to get the work done."
+    }
+  },
+  {
+    "pairId": "E110",
+    "language": "AR",
+    "edgeCaseType": "synonym_or_polysemy_distinct",
+    "expected": "distinct",
+    "rationale": "One sense refers to an organ of sight and the other to a natural water source.",
+    "conceptA": {
+      "semanticDescription": "عين means an eye when it refers to the organ used for seeing."
+    },
+    "conceptB": {
+      "semanticDescription": "عين can mean a spring where water emerges from the ground."
+    }
+  },
+  {
+    "pairId": "E111",
+    "language": "EN",
+    "edgeCaseType": "broad_rule_or_lexical_vs_syntax_distinct",
+    "expected": "distinct",
+    "rationale": "Both edits yield froze. One selects past tense in context and the other corrects an attempted past-tense form.",
+    "conceptA": {
+      "semanticDescription": "Choose the simple past froze for a freezing event located at a finished time such as last night.",
+      "correction": "The pipes [freeze -> froze] during the blackout last night."
+    },
+    "conceptB": {
+      "semanticDescription": "Freeze forms its simple past as froze through a vowel change rather than by adding -ed.",
+      "correction": "The pond [freezed -> froze] solid before the first snow."
+    }
+  },
+  {
+    "pairId": "E112",
+    "language": "DE",
+    "edgeCaseType": "broad_rule_or_lexical_vs_syntax_distinct",
+    "expected": "distinct",
+    "rationale": "Both edits yield fanden. The first moves the sentence into the past, and the second supplies the strong preterite stem.",
+    "conceptA": {
+      "semanticDescription": "Use the preterite fanden to narrate a completed discovery on an earlier day.",
+      "correction": "Am Vortag [finden -> fanden] die Helfer den Ersatzschlüssel unter der Kellertreppe."
+    },
+    "conceptB": {
+      "semanticDescription": "The plural preterite of finden is fanden, formed with the strong stem fand-.",
+      "correction": "Schließlich [findeten -> fanden] sie einen trockenen Platz für die Kisten."
+    }
+  },
+  {
+    "pairId": "E113",
+    "language": "ES",
+    "edgeCaseType": "broad_rule_or_lexical_vs_syntax_distinct",
+    "expected": "distinct",
+    "rationale": "One edit changes the tense of tener and the other repairs the irregular stem of its attempted preterite.",
+    "conceptA": {
+      "semanticDescription": "Use the preterite tuvieron for an obligation that arose on a specific finished occasion.",
+      "correction": "Anoche los huéspedes [tienen -> tuvieron] que evacuar el hotel."
+    },
+    "conceptB": {
+      "semanticDescription": "Tener forms its third-person plural preterite with the irregular stem tuv-, producing tuvieron.",
+      "correction": "Las dos cuadrillas [tenieron -> tuvieron] que esperar a que bajara la marea."
+    }
+  },
+  {
+    "pairId": "E114",
+    "language": "FR",
+    "edgeCaseType": "broad_rule_or_lexical_vs_syntax_distinct",
+    "expected": "distinct",
+    "rationale": "One edit selects the passé composé, while the other repairs only the participle within an existing compound past.",
+    "conceptA": {
+      "semanticDescription": "Use the passé composé for a single completed action anchored at a specific past time.",
+      "correction": "Hier à midi, elles [prennent -> ont pris] un taxi pour rentrer."
+    },
+    "conceptB": {
+      "semanticDescription": "The past participle of prendre is pris, as used with avoir in the passé composé.",
+      "correction": "Elles ont [prendu -> pris] le raccourci le long du canal."
+    }
+  },
+  {
+    "pairId": "E115",
+    "language": "DE",
+    "edgeCaseType": "broad_rule_or_lexical_vs_syntax_distinct",
+    "expected": "distinct",
+    "rationale": "Both complements use vor, but each is selected by a different predicate.",
+    "conceptA": {
+      "semanticDescription": "Warnen takes a vor phrase to name the danger someone is warned about.",
+      "correction": "Die Ärztin warnte uns [über -> vor] den Nebenwirkungen."
+    },
+    "conceptB": {
+      "semanticDescription": "Sich fürchten takes vor before the person, thing, or situation that causes fear.",
+      "correction": "Das Kind fürchtet sich [gegen -> vor] dem lauten Händetrockner."
+    }
+  },
+  {
+    "pairId": "E116",
+    "language": "PT",
+    "edgeCaseType": "broad_rule_or_lexical_vs_syntax_distinct",
+    "expected": "distinct",
+    "rationale": "Both edits supply de, but one introduces an abandoned plan and the other a proposition about which there is doubt.",
+    "conceptA": {
+      "semanticDescription": "Use de after desistir to introduce an activity or plan that someone has given up.",
+      "correction": "Desistimos [+de ]subir até o mirante quando começou a trovejar."
+    },
+    "conceptB": {
+      "semanticDescription": "Use de after duvidar to introduce the claim or fact about which someone has doubts.",
+      "correction": "O técnico duvidou [+de ]que a bateria durasse a noite inteira."
+    }
+  },
+  {
+    "pairId": "E117",
+    "language": "JA",
+    "edgeCaseType": "broad_rule_or_lexical_vs_syntax_distinct",
+    "expected": "distinct",
+    "rationale": "Both edits correct に, but it belongs to separate constructions for opposition and expertise.",
+    "conceptA": {
+      "semanticDescription": "Use に after a plan or proposal that is opposed with 反対する.",
+      "correction": "住民は深夜営業の計画[を -> に]反対しています。"
+    },
+    "conceptB": {
+      "semanticDescription": "Use に with 詳しい to identify the field in which someone has detailed knowledge.",
+      "correction": "祖父はこの町の歴史[を -> に]詳しいです。"
+    }
+  },
+  {
+    "pairId": "E118",
+    "language": "EN",
+    "edgeCaseType": "broad_rule_or_lexical_vs_syntax_distinct",
+    "expected": "distinct",
+    "rationale": "One edit selects resemble for physical likeness and the other corrects the argument structure of resemble.",
+    "conceptA": {
+      "semanticDescription": "Resemble means to look like or share features with someone or something.",
+      "correction": "In profile the puppet [imitates -> resembles] a heron."
+    },
+    "conceptB": {
+      "semanticDescription": "Resemble takes a direct object for the entity that something looks like.",
+      "correction": "The lamp resembles [-to ]a paper lantern."
+    }
+  },
+  {
+    "pairId": "E119",
+    "language": "ES",
+    "edgeCaseType": "broad_rule_or_lexical_vs_syntax_distinct",
+    "expected": "distinct",
+    "rationale": "One edit selects asistir for attending an event and the other supplies its event complement marker.",
+    "conceptA": {
+      "semanticDescription": "Asistir means to be present at an event such as a talk or meeting.",
+      "correction": "Hoy vamos a [atender -> asistir] a la charla inaugural."
+    },
+    "conceptB": {
+      "semanticDescription": "In its attendance sense, asistir takes a before the event someone attends.",
+      "correction": "Los vecinos asistieron [+a ]la reunión sobre el ruido."
+    }
+  },
+  {
+    "pairId": "E120",
+    "language": "RU",
+    "edgeCaseType": "broad_rule_or_lexical_vs_syntax_distinct",
+    "expected": "distinct",
+    "rationale": "One edit chooses the verb for admiring an intangible quality and the other corrects the case governed by that verb.",
+    "conceptA": {
+      "semanticDescription": "Восхищаться means to admire a quality such as someone’s patience or courage.",
+      "correction": "Я [любуюсь -> восхищаюсь] её терпением."
+    },
+    "conceptB": {
+      "semanticDescription": "Восхищаться takes an instrumental complement for what is admired.",
+      "correction": "Дети восхищались [мастерство акробатов -> мастерством акробатов]."
+    }
+  }
+]

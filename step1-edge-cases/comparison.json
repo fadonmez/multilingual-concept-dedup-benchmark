@@ -1,0 +1,1802 @@
+[
+  {
+    "pairId": "E021",
+    "expected": "merge",
+    "edgeCaseType": "one_sided_edit_same",
+    "language": "ES",
+    "v1": {
+      "score": 0.917567191827526,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9176570229866157,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E059",
+    "expected": "merge",
+    "edgeCaseType": "general_vs_specific_same",
+    "language": "ES",
+    "v1": {
+      "score": 0.985691676002555,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9901076929894731,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E003",
+    "expected": "merge",
+    "edgeCaseType": "compound_edit_same",
+    "language": "ES",
+    "v1": {
+      "score": 0.9068076575182891,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9016598547704511,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E102",
+    "expected": "distinct",
+    "edgeCaseType": "synonym_or_polysemy_distinct",
+    "language": "ES",
+    "v1": {
+      "score": 0.0042393267345022835,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.006945088224728244,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E068",
+    "expected": "distinct",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "language": "RU",
+    "v1": {
+      "score": 0.004262627185862881,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.010045974226165136,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E033",
+    "expected": "merge",
+    "edgeCaseType": "lexical_vs_complement_same",
+    "language": "FR",
+    "v1": {
+      "score": 0.9698340572146883,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9806687154299809,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E105",
+    "expected": "distinct",
+    "edgeCaseType": "synonym_or_polysemy_distinct",
+    "language": "ZH",
+    "v1": {
+      "score": 0.00342286934501636,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.004439132084248432,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E111",
+    "expected": "distinct",
+    "edgeCaseType": "broad_rule_or_lexical_vs_syntax_distinct",
+    "language": "EN",
+    "v1": {
+      "score": 0.311089512551729,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.012692174282260736,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E053",
+    "expected": "merge",
+    "edgeCaseType": "general_vs_specific_same",
+    "language": "NL",
+    "v1": {
+      "score": 0.7177404497755662,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.8616842194312635,
+      "decision": "distinct"
+    },
+    "change": "unchanged_wrong"
+  },
+  {
+    "pairId": "E028",
+    "expected": "merge",
+    "edgeCaseType": "one_sided_edit_same",
+    "language": "ZH",
+    "v1": {
+      "score": 0.960931165009557,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9792725004909453,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E013",
+    "expected": "merge",
+    "edgeCaseType": "compound_edit_same",
+    "language": "NL",
+    "v1": {
+      "score": 0.9936316621333867,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9871246669758056,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E089",
+    "expected": "distinct",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "language": "DE",
+    "v1": {
+      "score": 0.0125444148919523,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.006878189459767471,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E099",
+    "expected": "distinct",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "language": "HI",
+    "v1": {
+      "score": 0.009081161790722221,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.007621835176834223,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E071",
+    "expected": "distinct",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "language": "KO",
+    "v1": {
+      "score": 0.0033382869608573956,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.011329188939669051,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E037",
+    "expected": "merge",
+    "edgeCaseType": "lexical_vs_complement_same",
+    "language": "JA",
+    "v1": {
+      "score": 0.9533304816002739,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9816809884515603,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E002",
+    "expected": "merge",
+    "edgeCaseType": "compound_edit_same",
+    "language": "TR",
+    "v1": {
+      "score": 0.9458136820017278,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9743938941416431,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E107",
+    "expected": "distinct",
+    "edgeCaseType": "synonym_or_polysemy_distinct",
+    "language": "TR",
+    "v1": {
+      "score": 0.012115331990210544,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.012632964697936582,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E005",
+    "expected": "merge",
+    "edgeCaseType": "compound_edit_same",
+    "language": "FR",
+    "v1": {
+      "score": 0.9922880820191872,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.987336832103385,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E093",
+    "expected": "distinct",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "language": "RU",
+    "v1": {
+      "score": 0.006509636312701867,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.0064068960418410805,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E081",
+    "expected": "distinct",
+    "edgeCaseType": "one_sided_edit_distinct",
+    "language": "TR",
+    "v1": {
+      "score": 0.006553089440203697,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.011737572761772985,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E045",
+    "expected": "merge",
+    "edgeCaseType": "lexical_paraphrase_same",
+    "language": "RU",
+    "v1": {
+      "score": 0.9720516649580444,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.989417495569844,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E022",
+    "expected": "merge",
+    "edgeCaseType": "one_sided_edit_same",
+    "language": "DE",
+    "v1": {
+      "score": 0.9889080679367716,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9722454781985749,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E055",
+    "expected": "merge",
+    "edgeCaseType": "general_vs_specific_same",
+    "language": "PL",
+    "v1": {
+      "score": 0.9473562303722189,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9790383444270488,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E104",
+    "expected": "distinct",
+    "edgeCaseType": "synonym_or_polysemy_distinct",
+    "language": "FR",
+    "v1": {
+      "score": 0.003727441365821261,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.005216779933190748,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E058",
+    "expected": "merge",
+    "edgeCaseType": "general_vs_specific_same",
+    "language": "EN",
+    "v1": {
+      "score": 0.7510373893113598,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.810936104234892,
+      "decision": "distinct"
+    },
+    "change": "unchanged_wrong"
+  },
+  {
+    "pairId": "E086",
+    "expected": "distinct",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "language": "EN",
+    "v1": {
+      "score": 0.0027941164312457072,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.004759128050130122,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E114",
+    "expected": "distinct",
+    "edgeCaseType": "broad_rule_or_lexical_vs_syntax_distinct",
+    "language": "FR",
+    "v1": {
+      "score": 0.007959623985604637,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.015282572009624093,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E020",
+    "expected": "merge",
+    "edgeCaseType": "one_sided_edit_same",
+    "language": "TR",
+    "v1": {
+      "score": 0.9646219579886396,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9602199841202366,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E060",
+    "expected": "merge",
+    "edgeCaseType": "general_vs_specific_same",
+    "language": "FR",
+    "v1": {
+      "score": 0.9791443510757359,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.987993756787248,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E119",
+    "expected": "distinct",
+    "edgeCaseType": "broad_rule_or_lexical_vs_syntax_distinct",
+    "language": "ES",
+    "v1": {
+      "score": 0.021371762298871173,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.036583200444860006,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E038",
+    "expected": "merge",
+    "edgeCaseType": "lexical_vs_complement_same",
+    "language": "ZH",
+    "v1": {
+      "score": 0.9073539180395237,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.978411996367304,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E007",
+    "expected": "merge",
+    "edgeCaseType": "compound_edit_same",
+    "language": "PT",
+    "v1": {
+      "score": 0.9903408729758101,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9842849498953089,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E047",
+    "expected": "merge",
+    "edgeCaseType": "lexical_paraphrase_same",
+    "language": "EL",
+    "v1": {
+      "score": 0.9855429679055953,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.985064002671567,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E009",
+    "expected": "merge",
+    "edgeCaseType": "compound_edit_same",
+    "language": "JA",
+    "v1": {
+      "score": 0.9858869391691785,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9862593055728314,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E078",
+    "expected": "distinct",
+    "edgeCaseType": "one_sided_edit_distinct",
+    "language": "FR",
+    "v1": {
+      "score": 0.004646641961703181,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.006317992019535871,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E046",
+    "expected": "merge",
+    "edgeCaseType": "lexical_paraphrase_same",
+    "language": "ZH",
+    "v1": {
+      "score": 0.9856893577663279,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9867314583584695,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E057",
+    "expected": "merge",
+    "edgeCaseType": "general_vs_specific_same",
+    "language": "EL",
+    "v1": {
+      "score": 0.2925325314623163,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.9281138655978455,
+      "decision": "merge"
+    },
+    "change": "gained"
+  },
+  {
+    "pairId": "E044",
+    "expected": "merge",
+    "edgeCaseType": "lexical_paraphrase_same",
+    "language": "KO",
+    "v1": {
+      "score": 0.9885795007761256,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9858863006211223,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E027",
+    "expected": "merge",
+    "edgeCaseType": "one_sided_edit_same",
+    "language": "JA",
+    "v1": {
+      "score": 0.9897402684964806,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9882118517837623,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E074",
+    "expected": "distinct",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "language": "PL",
+    "v1": {
+      "score": 0.004257471983525697,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.007731650048814267,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E011",
+    "expected": "merge",
+    "edgeCaseType": "compound_edit_same",
+    "language": "KO",
+    "v1": {
+      "score": 0.9894946240305535,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9886391700615947,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E061",
+    "expected": "distinct",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "language": "EN",
+    "v1": {
+      "score": 0.0035086005750693586,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.012790854809951006,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E001",
+    "expected": "merge",
+    "edgeCaseType": "compound_edit_same",
+    "language": "EN",
+    "v1": {
+      "score": 0.9853952601264128,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9475115367801643,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E100",
+    "expected": "distinct",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "language": "EL",
+    "v1": {
+      "score": 0.007881670913963263,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.0050581707947985974,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E031",
+    "expected": "merge",
+    "edgeCaseType": "lexical_vs_complement_same",
+    "language": "EN",
+    "v1": {
+      "score": 0.9862753215862109,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9840086268642404,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E056",
+    "expected": "merge",
+    "edgeCaseType": "general_vs_specific_same",
+    "language": "AR",
+    "v1": {
+      "score": 0.9471776805227102,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9809923256056152,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E094",
+    "expected": "distinct",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "language": "JA",
+    "v1": {
+      "score": 0.007704947050896891,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.005509153388030109,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E090",
+    "expected": "distinct",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "language": "FR",
+    "v1": {
+      "score": 0.00314138606751957,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.0040420073894029684,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E072",
+    "expected": "distinct",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "language": "AR",
+    "v1": {
+      "score": 0.002626333120708006,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.008460397163249546,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E051",
+    "expected": "merge",
+    "edgeCaseType": "general_vs_specific_same",
+    "language": "HI",
+    "v1": {
+      "score": 0.934892075596229,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9727865719415091,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E077",
+    "expected": "distinct",
+    "edgeCaseType": "one_sided_edit_distinct",
+    "language": "DE",
+    "v1": {
+      "score": 0.004865866087393609,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.006320543074450077,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E050",
+    "expected": "merge",
+    "edgeCaseType": "lexical_paraphrase_same",
+    "language": "FR",
+    "v1": {
+      "score": 0.9909514270147306,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9932572466335448,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E092",
+    "expected": "distinct",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "language": "PT",
+    "v1": {
+      "score": 0.004555170807372514,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.004507848996366432,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E030",
+    "expected": "merge",
+    "edgeCaseType": "one_sided_edit_same",
+    "language": "AR",
+    "v1": {
+      "score": 0.9681336736642009,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9703820523803833,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E048",
+    "expected": "merge",
+    "edgeCaseType": "lexical_paraphrase_same",
+    "language": "TR",
+    "v1": {
+      "score": 0.975828540132348,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9833189204402822,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E070",
+    "expected": "distinct",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "language": "ZH",
+    "v1": {
+      "score": 0.003017040992109143,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.007819793374223994,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E019",
+    "expected": "merge",
+    "edgeCaseType": "one_sided_edit_same",
+    "language": "EN",
+    "v1": {
+      "score": 0.9448624007980669,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9515282877157695,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E042",
+    "expected": "merge",
+    "edgeCaseType": "lexical_paraphrase_same",
+    "language": "AR",
+    "v1": {
+      "score": 0.9665897052026947,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9832511770311088,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E097",
+    "expected": "distinct",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "language": "AR",
+    "v1": {
+      "score": 0.004921772986987319,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.012477206406859787,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E043",
+    "expected": "merge",
+    "edgeCaseType": "lexical_paraphrase_same",
+    "language": "HI",
+    "v1": {
+      "score": 0.9897538533556125,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9927573545525233,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E083",
+    "expected": "distinct",
+    "edgeCaseType": "one_sided_edit_distinct",
+    "language": "KO",
+    "v1": {
+      "score": 0.013284434884265396,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.01094426774580767,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E069",
+    "expected": "distinct",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "language": "JA",
+    "v1": {
+      "score": 0.004155145654645523,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.022833131286221872,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E098",
+    "expected": "distinct",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "language": "NL",
+    "v1": {
+      "score": 0.004668003708323795,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.004462076289096424,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E113",
+    "expected": "distinct",
+    "edgeCaseType": "broad_rule_or_lexical_vs_syntax_distinct",
+    "language": "ES",
+    "v1": {
+      "score": 0.12842539424805946,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.0190340808050668,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E065",
+    "expected": "distinct",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "language": "FR",
+    "v1": {
+      "score": 0.003725707227892585,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.010137107048187382,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E004",
+    "expected": "merge",
+    "edgeCaseType": "compound_edit_same",
+    "language": "DE",
+    "v1": {
+      "score": 0.9153591428867192,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9679473760049659,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E018",
+    "expected": "merge",
+    "edgeCaseType": "one_sided_edit_same",
+    "language": "EL",
+    "v1": {
+      "score": 0.9150757242220686,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9809430024097862,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E036",
+    "expected": "merge",
+    "edgeCaseType": "lexical_vs_complement_same",
+    "language": "RU",
+    "v1": {
+      "score": 0.9544057599761645,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9082761975882235,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E016",
+    "expected": "merge",
+    "edgeCaseType": "one_sided_edit_same",
+    "language": "HI",
+    "v1": {
+      "score": 0.97618030731772,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9862772582019695,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E024",
+    "expected": "merge",
+    "edgeCaseType": "one_sided_edit_same",
+    "language": "IT",
+    "v1": {
+      "score": 0.9676730969146291,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.976499522374938,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E035",
+    "expected": "merge",
+    "edgeCaseType": "lexical_vs_complement_same",
+    "language": "TR",
+    "v1": {
+      "score": 0.8841926949368395,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.8735377583213233,
+      "decision": "distinct"
+    },
+    "change": "unchanged_wrong"
+  },
+  {
+    "pairId": "E075",
+    "expected": "distinct",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "language": "HI",
+    "v1": {
+      "score": 0.0035600412456498047,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.008873634353125623,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E063",
+    "expected": "distinct",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "language": "ES",
+    "v1": {
+      "score": 0.0038485459733174953,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.007975860806693493,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E082",
+    "expected": "distinct",
+    "edgeCaseType": "one_sided_edit_distinct",
+    "language": "IT",
+    "v1": {
+      "score": 0.005694507006447343,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.006014407219138529,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E080",
+    "expected": "distinct",
+    "edgeCaseType": "one_sided_edit_distinct",
+    "language": "ZH",
+    "v1": {
+      "score": 0.0046917598947499965,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.005616104150488302,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E108",
+    "expected": "distinct",
+    "edgeCaseType": "synonym_or_polysemy_distinct",
+    "language": "RU",
+    "v1": {
+      "score": 0.005324787536436605,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.004839173081364617,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E101",
+    "expected": "distinct",
+    "edgeCaseType": "synonym_or_polysemy_distinct",
+    "language": "EN",
+    "v1": {
+      "score": 0.0042077532598032924,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.005496482008538975,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E067",
+    "expected": "distinct",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "language": "PT",
+    "v1": {
+      "score": 0.0030755564158892,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.007703663170317021,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E062",
+    "expected": "distinct",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "language": "TR",
+    "v1": {
+      "score": 0.002806963461882833,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.00912625728065242,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E115",
+    "expected": "distinct",
+    "edgeCaseType": "broad_rule_or_lexical_vs_syntax_distinct",
+    "language": "DE",
+    "v1": {
+      "score": 0.005405540497073942,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.025771426643490785,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E014",
+    "expected": "merge",
+    "edgeCaseType": "compound_edit_same",
+    "language": "SV",
+    "v1": {
+      "score": 0.9875733357601468,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.984743298284308,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E103",
+    "expected": "distinct",
+    "edgeCaseType": "synonym_or_polysemy_distinct",
+    "language": "DE",
+    "v1": {
+      "score": 0.003989309574661888,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.005162463195508205,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E084",
+    "expected": "distinct",
+    "edgeCaseType": "one_sided_edit_distinct",
+    "language": "RU",
+    "v1": {
+      "score": 0.010002912469948852,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.006634999374089479,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E073",
+    "expected": "distinct",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "language": "NL",
+    "v1": {
+      "score": 0.003800844863416852,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.015484974075228938,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E120",
+    "expected": "distinct",
+    "edgeCaseType": "broad_rule_or_lexical_vs_syntax_distinct",
+    "language": "RU",
+    "v1": {
+      "score": 0.014091181722219188,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.030683516281851526,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E025",
+    "expected": "merge",
+    "edgeCaseType": "one_sided_edit_same",
+    "language": "PT",
+    "v1": {
+      "score": 0.9575988798935801,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9640921075005172,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E085",
+    "expected": "distinct",
+    "edgeCaseType": "one_sided_edit_distinct",
+    "language": "EL",
+    "v1": {
+      "score": 0.026746866834665088,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.025903589914714933,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E079",
+    "expected": "distinct",
+    "edgeCaseType": "one_sided_edit_distinct",
+    "language": "JA",
+    "v1": {
+      "score": 0.006418611572669814,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.005589644413335803,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E110",
+    "expected": "distinct",
+    "edgeCaseType": "synonym_or_polysemy_distinct",
+    "language": "AR",
+    "v1": {
+      "score": 0.004939121826988373,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.00529178634064281,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E017",
+    "expected": "merge",
+    "edgeCaseType": "one_sided_edit_same",
+    "language": "ID",
+    "v1": {
+      "score": 0.9753324567279456,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9681064753226515,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E015",
+    "expected": "merge",
+    "edgeCaseType": "compound_edit_same",
+    "language": "PL",
+    "v1": {
+      "score": 0.9239116534920885,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.913026851788072,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E064",
+    "expected": "distinct",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "language": "DE",
+    "v1": {
+      "score": 0.003646888306573773,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.010831295698733086,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E039",
+    "expected": "merge",
+    "edgeCaseType": "lexical_vs_complement_same",
+    "language": "KO",
+    "v1": {
+      "score": 0.9731326169001181,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9841394015064033,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E116",
+    "expected": "distinct",
+    "edgeCaseType": "broad_rule_or_lexical_vs_syntax_distinct",
+    "language": "PT",
+    "v1": {
+      "score": 0.0032336168246305842,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.012163178995398309,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E066",
+    "expected": "distinct",
+    "edgeCaseType": "compound_edit_split_distinct",
+    "language": "IT",
+    "v1": {
+      "score": 0.0034136560339070574,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.005945688061344633,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E088",
+    "expected": "distinct",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "language": "ES",
+    "v1": {
+      "score": 0.0028143513539136207,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.0029705413739429237,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E052",
+    "expected": "merge",
+    "edgeCaseType": "general_vs_specific_same",
+    "language": "ID",
+    "v1": {
+      "score": 0.8685718049844495,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.9540760364384426,
+      "decision": "merge"
+    },
+    "change": "gained"
+  },
+  {
+    "pairId": "E029",
+    "expected": "merge",
+    "edgeCaseType": "one_sided_edit_same",
+    "language": "KO",
+    "v1": {
+      "score": 0.945974266789046,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.953227522681892,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E040",
+    "expected": "merge",
+    "edgeCaseType": "lexical_vs_complement_same",
+    "language": "IT",
+    "v1": {
+      "score": 0.981329293744907,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9804320573098467,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E095",
+    "expected": "distinct",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "language": "ZH",
+    "v1": {
+      "score": 0.04945194065274135,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.0365879797069044,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E054",
+    "expected": "merge",
+    "edgeCaseType": "general_vs_specific_same",
+    "language": "SV",
+    "v1": {
+      "score": 0.9829747411018671,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.96926072773165,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E096",
+    "expected": "distinct",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "language": "KO",
+    "v1": {
+      "score": 0.011214743813169371,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.006109757985126916,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E112",
+    "expected": "distinct",
+    "edgeCaseType": "broad_rule_or_lexical_vs_syntax_distinct",
+    "language": "DE",
+    "v1": {
+      "score": 0.605533919089097,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.08068325530106436,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E008",
+    "expected": "merge",
+    "edgeCaseType": "compound_edit_same",
+    "language": "RU",
+    "v1": {
+      "score": 0.9289793253234899,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9744008364578074,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E049",
+    "expected": "merge",
+    "edgeCaseType": "lexical_paraphrase_same",
+    "language": "DE",
+    "v1": {
+      "score": 0.9811289099201035,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.985865268694558,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E076",
+    "expected": "distinct",
+    "edgeCaseType": "one_sided_edit_distinct",
+    "language": "ES",
+    "v1": {
+      "score": 0.004019387519298779,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.0050875129834714915,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E041",
+    "expected": "merge",
+    "edgeCaseType": "lexical_paraphrase_same",
+    "language": "JA",
+    "v1": {
+      "score": 0.983461359660827,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9839625197152861,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E091",
+    "expected": "distinct",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "language": "IT",
+    "v1": {
+      "score": 0.00591705588350677,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.0043696560021225395,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E023",
+    "expected": "merge",
+    "edgeCaseType": "one_sided_edit_same",
+    "language": "FR",
+    "v1": {
+      "score": 0.980166547267025,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9902366321631867,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E026",
+    "expected": "merge",
+    "edgeCaseType": "one_sided_edit_same",
+    "language": "RU",
+    "v1": {
+      "score": 0.7148928495952397,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.9079782992330858,
+      "decision": "merge"
+    },
+    "change": "gained"
+  },
+  {
+    "pairId": "E032",
+    "expected": "merge",
+    "edgeCaseType": "lexical_vs_complement_same",
+    "language": "DE",
+    "v1": {
+      "score": 0.8989969204014167,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.9748686776310582,
+      "decision": "merge"
+    },
+    "change": "gained"
+  },
+  {
+    "pairId": "E012",
+    "expected": "merge",
+    "edgeCaseType": "compound_edit_same",
+    "language": "AR",
+    "v1": {
+      "score": 0.9534653952602246,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9570927820768587,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E118",
+    "expected": "distinct",
+    "edgeCaseType": "broad_rule_or_lexical_vs_syntax_distinct",
+    "language": "EN",
+    "v1": {
+      "score": 0.010456869654831226,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.0741079855369363,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E006",
+    "expected": "merge",
+    "edgeCaseType": "compound_edit_same",
+    "language": "IT",
+    "v1": {
+      "score": 0.9205645822106908,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9781530588563794,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E106",
+    "expected": "distinct",
+    "edgeCaseType": "synonym_or_polysemy_distinct",
+    "language": "JA",
+    "v1": {
+      "score": 0.005589494638921266,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.004214535549823639,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E034",
+    "expected": "merge",
+    "edgeCaseType": "lexical_vs_complement_same",
+    "language": "ES",
+    "v1": {
+      "score": 0.9091472131877596,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9814622873572875,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E109",
+    "expected": "distinct",
+    "edgeCaseType": "synonym_or_polysemy_distinct",
+    "language": "KO",
+    "v1": {
+      "score": 0.011639812538877968,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.007144634492360604,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E010",
+    "expected": "merge",
+    "edgeCaseType": "compound_edit_same",
+    "language": "ZH",
+    "v1": {
+      "score": 0.9802814611853873,
+      "decision": "merge"
+    },
+    "v3": {
+      "score": 0.9876697561208532,
+      "decision": "merge"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E117",
+    "expected": "distinct",
+    "edgeCaseType": "broad_rule_or_lexical_vs_syntax_distinct",
+    "language": "JA",
+    "v1": {
+      "score": 0.007814144274452029,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.010705207252194381,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  },
+  {
+    "pairId": "E087",
+    "expected": "distinct",
+    "edgeCaseType": "same_form_diff_function_distinct",
+    "language": "TR",
+    "v1": {
+      "score": 0.00856369126120362,
+      "decision": "distinct"
+    },
+    "v3": {
+      "score": 0.00588222334127218,
+      "decision": "distinct"
+    },
+    "change": "unchanged_correct"
+  }
+]
